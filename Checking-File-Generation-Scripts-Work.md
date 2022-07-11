@@ -45,9 +45,12 @@ Scripts run in crontab are createDataFile_hd.sh, createMetadataFile_dc4_hd.sh
 If all these scripts are running successfully, you should see data files getting copied into /data0/dc4,
 then json files appearing, and then them showing as *.copied.
 
-At full blast these scripts will be running 6x an hour, generating in aggregate 750GB every time they run 
+These scripts are running currently 4x an hour, generating in aggregate 750GB every time they run 
 and 100TB over the course of the 24-hour day.  This will make significant I/O load on the machines that
-will be noticeable since we are actually copying, not symlinking.  We may end up making dc4 directories on other data areas besides /data0 to spread out the load.
+will be noticeable since we are actually copying, not symlinking.  We have made directories /data1/dc4,
+/data2/dc4, and /data3/dc4 to spread out the load.  Eventually to make the full rate we have to either
+add another machine or switch to symlinking rather than copying files.
+
 
 We are working on getting all the various data challenge operators access to the np04daq account.
 We don't have it yet.
