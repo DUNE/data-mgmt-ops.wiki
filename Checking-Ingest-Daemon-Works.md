@@ -3,13 +3,20 @@ All data management people have rights to log into this VM as root and as np04da
 
 Ingest daemon is installed in the /home/np04data/FTS-light/product_3.7.1 directory.
 It does *not* auto-start on reboot right now
+```
+
 np04data 32191     1 12 Jun22 ?        2-02:13:03 python3 Mover.py -c mover.cfg -l /tmp/ingest-daemon.log
 
+```
+
 If it needs a restart
+
+```
 
 cd /home/np04data/FTS-light/product_3.7.1
 nohup python3 Mover.py -c mover.cfg -l /tmp/ingest-daemon.log < /dev/null > ingest-daemon.out 2>ingest-daemon.err &
 
+```
 If you need to stop it, just kill the Mover.py process
 
 Can verify the GUI is running by
