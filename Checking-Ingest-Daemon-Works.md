@@ -21,12 +21,22 @@ If you need to stop it, just kill the Mover.py process
 
 Can verify the GUI is running by
 
-CERN:  http://protodune-ftslight7.cern.ch:8088/ingest-daemon
-FNAL:  http://protodune-ftslight7.cern.ch:8080/ingest-daemon
-Elsewhere:  http://127.0.0.1:8080/ingest-daemon
+* CERN:  http://protodune-ftslight7.cern.ch:8088/ingest-daemon
+* FNAL:  http://protodune-ftslight7.cern.ch:8080/ingest-daemon
+* Elsewhere:  http://127.0.0.1:8080/ingest-daemon
 
 Look at the Charts section to see recent transfers.
 note that the graphs show US time by default.
 
 Logs are in the same working directory plus also in /tmp/ingest-daemon.log
+
+If you look at the chart you will see it is not uncommon to have a bunch of red failed transfers
+at 21:00 each night, this has been happening when the fts delegation expires.
+We think we have this fixed now but will only find out at the next 21:00.
+Syntax of how to do the delegation can be found in 
+
+/etc/cron.d/get_ticket_np04data
+
+
+
 
