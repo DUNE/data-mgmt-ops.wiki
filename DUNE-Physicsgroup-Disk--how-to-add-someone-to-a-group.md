@@ -8,7 +8,8 @@ curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-sec
 
 # Setting the user access to the compute resource with that group
 
-curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "username=pweather" --data-urlencode "groupname=dunebeam" --data-urlencode "grouptype=UnixGroup"  https://ferry.fnal.gov:8445/addUserToGroup
+curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "username=pweather" --data-urlencode "resourcename=dune" --data-urlencode "groupname=dunebeam"  https://ferry.fnal.gov:8445/setUserAccessToComputeResource
+
 
 # Adding that FQAN to the user
 
