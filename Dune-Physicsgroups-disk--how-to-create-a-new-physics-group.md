@@ -5,6 +5,7 @@ The use of the physicsgroups area is described here, as are all the existing gro
 https://wiki.dunescience.org/wiki/DUNE_Computing/Using_the_Physics_Groups_Persistent_Space_at_Fermilab
 
 Steve todo--need to make scripts of this sequence with substitutions for the various fields
+There is a Service Desk ticket RITM1340711 that is requesting the Service Desk to automate all of this.
 
 
 DUNE has 11 physicsgroups represented in the /pnfs/dune/persistent/physicsgroups area.  
@@ -24,12 +25,26 @@ Once the service desk gets back to you with the UID and GID then it is OK to sta
 
 # Create the group in ferry
 
-curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "groupname=dunebeam" --data-urlencode "grouptype=unixgroup" --
+curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "groupname=dunebeam" --data-urlencode "grouptype=unixgroup" https://ferry.fnal.gov:8445/createGroup
 
+# Add the group to the DUNE unit
+
+curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "groupname=dunebeam" --data-urlencode "grouptype=unixgroup" --data-urlencode "unitname=dune" https://ferry.fnal.gov:8445/addGroupToUnit
+
+# Create a new FQAN
+
+curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --
+data-urlencode "fqan=/dune/Role=Beam/Capability=NULL" --data-urlencode "unitname=dune" https://ferry.fnal.gov:8445/createFQAN
+
+# Set the user to have this FQAN
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "username=ljf26" --data-urlencode "fqan=/dune/Role=Beam/Capability=NULL" --data-urlencode "unitname=dune" https://ferry.fnal.gov:8445/setUserExperimentFQAN
 
+# Create a Capability Set
+
  curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "setname=dunebeam" --data-urlencode "pattern=compute.cancel,compute.create,compute.modify,compute.read,storage.create:/dune/persistent/physicsgroups/dunebeam,storage.create:/dune/scratch/users/${uid},storage.read:/dune"  https://ferry.fnal.gov:8445/createCapabilitySet
+
+# Associate the Capability Set with the FQAN
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "setname=dunebeam" --data-urlencode "unitname=dune" --data-urlencode "role=/dune/Role=Beam/Capability=NULL" https://ferry.fnal.gov:8445/addCapabilitySetToFQAN
 
