@@ -29,4 +29,8 @@ rucio_host = https://dune-rucio.fnal.gov
 auth_host = https://auth-dune-rucio.fnal.gov
 webui_host = https://webui-dune-rucio.fnal.gov
 
+Internal rucio monitoring https://landscape.fnal.gov/monitor/d/ngBq2aQmk/rucio-internal?orgId=1&from=now-6M&to=now&var-deployment=rucio_dune_okd
+
+
+
 
