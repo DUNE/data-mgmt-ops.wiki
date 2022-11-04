@@ -13,8 +13,10 @@ If it needs a restart
 
 ```
 
-cd /home/np04data/FTS-light/product_3.7.1
-nohup python3 Mover.py -c mover.cfg -l /tmp/ingest-daemon.log < /dev/null > ingest-daemon.out 2>ingest-daemon.err &
+cd /home/np04data/FTS-light/bin
+./start.sh
+
+
 
 ```
 If you need to stop it, just kill the Mover.py process
