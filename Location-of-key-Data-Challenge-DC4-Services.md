@@ -14,11 +14,11 @@ ssh -l <username> lxplus.cern.ch -L 8080:protodune-ftslight7.cern.ch:8080
 then http://127.0.0.1:8080/ingest-daemon
 
 ## Declaration daemon 
-For data challenge runs the declaration daemon is on protodune-fts-test7.cern.ch
-at CERN can be accessed directly http://protodune-fts-test7.cern.ch:8089/declad/
-on Fermi VPN can be accessed http://protodune-ftslight7.cern.ch:8080/declad/
+For data challenge runs the declaration daemon is on protodune-declad7.cern.ch
+at CERN can be accessed directly http://protodune-declad7.cern.ch:8089/declad7/
+on Fermi VPN can be accessed http://protodune-ftslight7.cern.ch:8080/declad7/
 anywhere else via ssh tunnel as above
-http://127.0.0.1:8080/declad/
+http://127.0.0.1:8080/declad7/
 
 ## MetaCat
 https://metacat.fnal.gov:9443/dune_meta_demo/app/gui
