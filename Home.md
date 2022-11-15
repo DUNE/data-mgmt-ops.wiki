@@ -13,4 +13,9 @@ This is the DUNE data-management-ops wiki
 
 [[Checking Rucio Works]]
 
+[[Legacy FTS Light]]
+
+[[Legacy FTS Support]]
+
+
 
