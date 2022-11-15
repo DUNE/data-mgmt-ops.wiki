@@ -38,3 +38,7 @@ with ssh tunnel
 
 http://127.0.0.1:8080/fts-light-combined
 
+By default--FTS-light scans all 4 data directories of all four servers 
+np04-srv-001 through np04-srv-004, disks /data0 through /data3 on each.
+It is looking for a predetermined set of wild card file names.
+
