@@ -1,7 +1,4 @@
-# List of DUNE data challenge monitoring pages
 
-Prepare the list of links here for ease of editing.  Move to wiki once in decent shape.
-Right now I’m just suggesting….
 
 ## OUR LOGBOOK
 
