@@ -68,7 +68,7 @@ Fifemon  https://fifemon.fnal.gov/monitor/d/000000004/experiment-overview?from=n
 
 DUNE CRIC - https://dune-cric.cern.ch/core/experimentsite/list/
 
-EGI
+EGI https://accounting.egi.eu/wlcg/countries/
 
 ETF https://etf-dune-preprod.cern.ch/etf/check_mk/index.py?start_url=%2Fetf%2Fcheck_mk%2Fview.py%3Fview_name%3Dallhosts
 
