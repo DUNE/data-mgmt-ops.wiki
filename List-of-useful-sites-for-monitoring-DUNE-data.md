@@ -83,6 +83,8 @@ https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/7eb1cea0-ca5e-11
 
 SAM project monitoring  https://samweb.fnal.gov:8483/station_monitor/dune/stations/dune/projects
 
+Data Dispatcher project monitoring https://metacat.fnal.gov:9443/dune/dd/gui/P/projects
+
 Enstore monitoring https://www-stken.fnal.gov/enstore/encp_enstore_system.html
 
 FNAL FTS http://dunesamgpvm01.fnal.gov:8787/fts/status  (requires proxy or VPN)
