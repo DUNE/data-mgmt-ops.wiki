@@ -26,6 +26,11 @@ Ingest Daemon a.k.a FTS-light3: http://127.0.0.1:8080/ingest-daemon/index (requi
 (at CERN http://protodune-fts-test7.cern.ch:8089/declad/)
 (on FNAL VPN http://protodune-ftslight7.cern.ch:8080/declad)
 
+The above should now be http://127.0.0.1/declad7/index
+(at CERN http://protodune-declad7.cern.ch:8089/declad7)
+(on FNAL VPN https://protodune-ftslight7.cern.ch:8080/declad7)
+
+
 Overview of the CERN FTS3 instance:
 https://fts3-public.cern.ch:8449/fts3/ftsmon/#/                 
 Grafana for the CERN FTS3 instance: (needs CERN SSO)      
