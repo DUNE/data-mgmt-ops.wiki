@@ -2,20 +2,19 @@
 
 ## OUR LOGBOOK
 
-Logbook for data challenge https://dbweb8.fnal.gov:8443/ECL/dunepro/E/index?category_id=16  ask Heidi to become a member if you cannot create entries.
+**THIS SHOULD EITHER BE NUKED OR START TO GET USED** Logbook for data challenge https://dbweb8.fnal.gov:8443/ECL/dunepro/E/index?category_id=16  ask Heidi to become a member if you cannot create entries.
 
 ## Raw Data movement
 
 Master page for np02/np04 daq https://twiki.cern.ch/twiki/bin/view/CENF/DUNEDAQProto
 
-Np04 ELISA logbook   https://pdsp-elog.cern.ch/elisa/display  (requires CERN login)
+(Note: see below for how to set up proxies that allow external access to CERN sites.)
 
-Np04 monitors: http://localhost:3000/d/ZQf3HyLnz/daq-overview?orgId=1&refresh=5s  or http://np04-srv-009 :3000/d/ZQf3HyLnz/daq-overview?orgId=1&refresh=5s
+NP04 ELISA logbook   https://pdsp-elog.cern.ch/elisa/display  (requires CERN login)
 
+NP04 monitors: http://localhost:3000/d/ZQf3HyLnz/daq-overview?orgId=1&refresh=5s  or http://np04-srv-009.cern.ch:3000/dashboards (requires onsite or CERN VPN)
 
-(see below for how to set up proxies that allow external access to CERN sites.
-
-Np02-coldbox logbook  https://np-vd-coldbox-elog.cern.ch/elisa/display  (requires CERN login)
+**THIS LINK/SITE IS BROKEN** NP02-coldbox logbook  https://np-vd-coldbox-elog.cern.ch/elisa/display  (requires CERN login)
 
 
 Ingest Daemon a.k.a FTS-light3: http://127.0.0.1:8080/ingest-daemon/index (requires proxy see bottom of page)
@@ -23,37 +22,40 @@ Ingest Daemon a.k.a FTS-light3: http://127.0.0.1:8080/ingest-daemon/index (requi
 (on FNAL VPN http://protodune-ftslight7.cern.ch:8080/ingest-daemon)
 
 
-Declaration Daemon: http://127.0.0.1:8080/declad/index (requires proxy see bottom of page)
+**THIS LINK/SITE IS BROKEN, BOTH CERN AND FNAL** Declaration Daemon: http://127.0.0.1:8080/declad/index (requires proxy see bottom of page)
 (at CERN http://protodune-fts-test7.cern.ch:8089/declad/)
 (on FNAL VPN http://protodune-ftslight7.cern.ch:8080/declad)
 
-FTS3:
-https://fts3-public.cern.ch:8449/fts3/ftsmon/#/
-Grafana for same:  (needs CERN SSO)
-https://monit-grafana.cern.ch/d/veRQSWBGz/fts-servers-dashboard
-https://monit-grafana.cern.ch/d/veRQSWBGz/fts-servers-dashboard?orgId=25&var-group_by=vo&var-vo=dune&var-src_country=All&var-dst_country=All&var-src_site=All&var-source_se=All&var-dst_site=All&var-dest_se=All&var-fts_server=All&var-staging=All&var-bin=1h&var-dest_hostname=All&var-source_hostname=All
+Overview of the CERN FTS3 instance:
+https://fts3-public.cern.ch:8449/fts3/ftsmon/#/                 
+Grafana for the CERN FTS3 instance: (needs CERN SSO)      
+https://monit-grafana.cern.ch/d/veRQSWBGz/fts-servers-dashboard             
+Grafana for just DUNE on CERN FTS3: (needs CERN SSO) https://monit-grafana.cern.ch/d/veRQSWBGz/fts-servers-dashboard?orgId=25&var-group_by=vo&var-vo=dune&var-src_country=All&var-dst_country=All&var-src_site=All&var-source_se=All&var-dst_site=All&var-dest_se=All&var-fts_server=All&var-staging=All&var-bin=1h&var-dest_hostname=All&var-source_hostname=All
 
 
-METACAT_SERVER_URL=https://metacat.fnal.gov:9443/dune_meta_demo/app
-METACAT_AUTH_SERVER_URL=https://metacat.fnal.gov:8143/auth/dune
+METACAT_SERVER_URL=https://metacat.fnal.gov:9443/dune_meta_demo/app                  
+METACAT_AUTH_SERVER_URL=https://metacat.fnal.gov:8143/auth/dune                
 DUNE MetaCat GUI: https://metacat.fnal.gov:9443/dune_meta_demo/app/gui/index
 
 ## Relevant databases
 
 IFBEAM https://dbweb8.fnal.gov:8443/ifbeam/bmon/pdunemon/Display
 
-Run config
+Run config: **NEED TO UPDATE WITH CURRENT WEBSITE**
 
-Slow controls
+### Slow controls
+
 Overview talk from database meeting:
 https://indico.fnal.gov/event/54126/contributions/239184/attachments/154057/200060/slow-cotrols-data_lino_gerlach.pdf
-Limited access:	detector experts access that data via a website
-https://np04-slow-control.web.cern.ch/
-DCS-DB is accessed via read-only rest API
-https://gitlab.cern.ch/ep-dt-di/dcsdb-rest
+
+Limited access:	detector experts access that data via a website https://np04-slow-control.web.cern.ch/
+
+DCS-DB is accessed via read-only rest API https://gitlab.cern.ch/ep-dt-di/dcsdb-rest
+
 DB itself can only be accessed from within CERN network and CERN strongly discourages the use of vpns for this purpose
 
- https://gitlab.cern.ch/ep-dt-di/dcsdb-rest gave me a 404 error after CERN authentication.
+ **THIS LINK IS DEAD AND THAT REPO DOES NOT EXIST NOW**
+https://gitlab.cern.ch/ep-dt-di/dcsdb-rest gave me a 404 error after CERN authentication.
 	-> only a few members have been granted access to that repo
 -> I contacted one of the maintainers
 Maybe I need to join a group?  We may not need this but having some insight is useful.
@@ -65,14 +67,13 @@ Maybe I need to join a group?  We may not need this but having some insight is u
 
 Fifemon  https://fifemon.fnal.gov/monitor/d/000000004/experiment-overview?from=now-24h&to=now-5m&var-experiment=dune&orgId=1
 
-
 DUNE CRIC - https://dune-cric.cern.ch/core/experimentsite/list/
 
 EGI https://accounting.egi.eu/wlcg/countries/
 
 ETF https://etf-dune-preprod.cern.ch/etf/check_mk/index.py?start_url=%2Fetf%2Fcheck_mk%2Fview.py%3Fview_name%3Dallhosts
 
-OSU global map http://fermicloud584.fnal.gov:3000/new under construction
+**THIS LINK IS BUSTED** OSU global map http://fermicloud584.fnal.gov:3000/new under construction
 
 Perfsonar: https://psmad.opensciencegrid.org/maddash-webui/index.cgi?dashboard=DUNE%20Mesh%20Config
 
@@ -89,9 +90,9 @@ Enstore monitoring https://www-stken.fnal.gov/enstore/encp_enstore_system.html
 
 FNAL FTS http://dunesamgpvm01.fnal.gov:8787/fts/status  (requires proxy or VPN)
 
-Dcache network  https://mrtg.fnal.gov/weathermap/wx-protodune.html
+Dcache network  https://mrtg.fnal.gov/weathermap/wx-protodune.html (requires proxy or VPN)
 
-ESNET plot https://my.es.net/oscars/view/P6FG
+ESNET plot https://my.es.net/oscars/view/RR94 (changed from the previous /P6FG)
 
 ## Job monitoring
 
@@ -103,9 +104,9 @@ Workflow System https://wfs.dune.hep.ac.uk/dashboard/
 
 Fifebatch - can check out batch sites https://fifemon.fnal.gov/kibana/goto/ee9456df25ce77417eaee9ffa56c4def
 
-offsite running jobs: https://lsvip.fnal.gov/monitor/d/000000053/experiment-batch-details?orgId=1&var-experiment=dune&viewPanel=10
+offsite running jobs for last 24 hours: https://lsvip.fnal.gov/monitor/d/000000053/experiment-batch-details?orgId=1&var-experiment=dune&viewPanel=10
 
-jobs efficiency: https://fifemon.fnal.gov/monitor/d/000000069/user-efficiency-details?orgId=1&from=now-7d&to=now-5m&var-user=dunepro
+jobs efficiency for last 24 hours: https://fifemon.fnal.gov/monitor/d/000000069/user-efficiency-details?orgId=1&from=now-7d&to=now-5m&var-user=dunepro
 
 jobs distribution among countries: https://fifemon.fnal.gov/kibana/goto/79b9c2e5e06828809d3a7ea410045bff
 
@@ -125,7 +126,7 @@ GGUS  http://cern.ch/go/p6s8
 
 ## Reporting
 
-https://fifemon.fnal.gov/monitor/d/r6UDhH-iz/sppm-sc-pmt-prep?orgId=1&var-expName=DUNE&var-graphiteQuery=%7Bdune,DUNE,marslbne,lbne%7D&var-esQuery=(dune%20OR%20DUNE%20OR%20marslbne%20OR%20lbne)&var-NASQuery=(dune*%20OR%20DUNE*%20OR%20marslbne*%20OR%20lbne*)&var-dCacheQuery=(dune%7CDUNE%7Cmarslbne%7Clbne)&var-enstoreQuery=(dune%7CDUNE%7Cmarslbne%7Clbne)
+FCRSG Plots: https://fifemon.fnal.gov/monitor/d/r6UDhH-iz/sppm-sc-pmt-prep?orgId=1&var-expName=DUNE&var-graphiteQuery=%7Bdune,DUNE,marslbne,lbne%7D&var-esQuery=(dune%20OR%20DUNE%20OR%20marslbne%20OR%20lbne)&var-NASQuery=(dune*%20OR%20DUNE*%20OR%20marslbne*%20OR%20lbne*)&var-dCacheQuery=(dune%7CDUNE%7Cmarslbne%7Clbne)&var-enstoreQuery=(dune%7CDUNE%7Cmarslbne%7Clbne)
 
 ## General Documentation
 
