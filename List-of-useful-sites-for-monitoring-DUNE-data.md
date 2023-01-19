@@ -1,8 +1,5 @@
 
 
-## OUR LOGBOOK
-
-**THIS SHOULD EITHER BE NUKED OR START TO GET USED** Logbook for data challenge https://dbweb8.fnal.gov:8443/ECL/dunepro/E/index?category_id=16  ask Heidi to become a member if you cannot create entries.
 
 ## Raw Data movement
 
@@ -161,6 +158,11 @@ Simplified without p3s-web (which is now defunct)
 Ssh username@lxplus.cern.ch -L 8080:protodune-ftslight7.cern.ch:8080
 
 ssh -l $FNALUSER dunegpvm01.fnal.gov  -L 8787:dunesamgpvm02.fnal.gov:80 -L 8788:mrtg.fnal.gov:8788
+
+
+## OUR LOGBOOK
+
+**THIS SHOULD EITHER BE NUKED OR START TO GET USED** Logbook for data challenge https://dbweb8.fnal.gov:8443/ECL/dunepro/E/index?category_id=16  ask Heidi to become a member if you cannot create entries.
 
 
 ## OLD pages
