@@ -31,10 +31,14 @@ curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-sec
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "groupname=dunebeam" --data-urlencode "grouptype=unixgroup" --data-urlencode "unitname=dune" https://ferry.fnal.gov:8445/addGroupToUnit
 
+# Add the user to the group
+
+curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "username=dunebeam" --data-urlencode  "groupname=dunebeam" --data-urlencode "grouptype=UnixGroup" https://ferry.fnal.gov:8445/addGroupToUnit
+
 # Create a new FQAN
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --
-data-urlencode "fqan=/dune/Role=Beam/Capability=NULL" --data-urlencode "unitname=dune" https://ferry.fnal.gov:8445/createFQAN
+data-urlencode "fqan=/dune/Role=Beam/Capability=NULL" --data-urlencode "unitname=dune" --data-urlencode "mapped_group=dunebeam" https://ferry.fnal.gov:8445/createFQAN
 
 # Create a Capability Set
 
