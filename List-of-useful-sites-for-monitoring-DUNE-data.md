@@ -45,6 +45,11 @@ IFBEAM https://dbweb8.fnal.gov:8443/ifbeam/bmon/pdunemon/Display
 
 Run config: **NEED TO UPDATE WITH CURRENT WEBSITE**
 
+### uConDB test
+
+https://dbdata0vm.fnal.gov:9443/dune_con_prod/app/get?table=pdunesp.lifetime_purmon&type=data&tag=v1.0&t0=1541524343&t1=1541697143&columns=center,low,high
+
+
 ### Slow controls
 
 Overview talk from database meeting:
