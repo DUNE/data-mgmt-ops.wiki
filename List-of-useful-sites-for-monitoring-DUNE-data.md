@@ -34,10 +34,16 @@ Grafana for the CERN FTS3 instance: (needs CERN SSO)
 https://monit-grafana.cern.ch/d/veRQSWBGz/fts-servers-dashboard             
 Grafana for just DUNE on CERN FTS3: (needs CERN SSO) https://monit-grafana.cern.ch/d/veRQSWBGz/fts-servers-dashboard?orgId=25&var-group_by=vo&var-vo=dune&var-src_country=All&var-dst_country=All&var-src_site=All&var-source_se=All&var-dst_site=All&var-dest_se=All&var-fts_server=All&var-staging=All&var-bin=1h&var-dest_hostname=All&var-source_hostname=All
 
+demo:
+                 
+ DUNE MetaCat GUI: https://metacat.fnal.gov:9443/dune_meta_demo/app/gui/index
+ METACAT_AUTH_SERVER_URL=https://metacat.fnal.gov:8143/auth/dune_dev
+ METACAT_SERVER_URL=https://metacat.fnal.gov:9443/dune_meta_prod/app
 
-METACAT_SERVER_URL=https://metacat.fnal.gov:9443/dune_meta_demo/app                  
-METACAT_AUTH_SERVER_URL=https://metacat.fnal.gov:8143/auth/dune                
-DUNE MetaCat GUI: https://metacat.fnal.gov:9443/dune_meta_demo/app/gui/index
+production:
+ METACAT_SERVER_URL=https://metacat.fnal.gov:9443/dune_meta_prod/app
+ METACAT_AUTH_SERVER_URL=https://metacat.fnal.gov:8143/auth/dune                
+ DUNE MetaCat GUI: https://metacat.fnal.gov:9443/dune_meta_prod/app/gui/datasets
 
 ## Relevant databases
 
