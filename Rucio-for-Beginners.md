@@ -6,9 +6,8 @@ Thanks to Doug Benjamin
 
 `source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh`
 
->  Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org
-
->  Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
+>   Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org
+>   Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 
 
 
@@ -52,16 +51,16 @@ for example - dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
 
 `rucio list-dataset-replicas --deep dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901`
 
-> DATASET: dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
-> +-------------------------+---------+---------+
-> | RSE                     |   FOUND |   TOTAL |
-> |-------------------------+---------+---------|
-> | PRAGUE                  |      60 |      60 |
-> | DUNE_ES_PIC             |      60 |      60 |
-> | DUNE_CERN_EOS           |      60 |      60 |
-> | DUNE_US_FNAL_DISK_STAGE |      60 |      60 |
-> | MANCHESTER              |      60 |      60 |
-> | DUNE_US_BNL_SDCC        |      60 |      60 |
-> +-------------------------+---------+---------+
+>    DATASET: dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
+>    +-------------------------+---------+---------+
+>    | RSE                     |   FOUND |   TOTAL |
+>    |-------------------------+---------+---------|
+>    | PRAGUE                  |      60 |      60 |
+>    | DUNE_ES_PIC             |      60 |      60 |
+>    | DUNE_CERN_EOS           |      60 |      60 |
+>    | DUNE_US_FNAL_DISK_STAGE |      60 |      60 |
+>    | MANCHESTER              |      60 |      60 |
+>    | DUNE_US_BNL_SDCC        |      60 |      60 |
+>    +-------------------------+---------+---------+
 
 
