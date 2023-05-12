@@ -1,5 +1,7 @@
 Thanks to Doug Benjamin
 
+The Rucio Documentation: <http://rucio.cern.ch/documentation/>
+
 
 ##   First setup DUNE software on dunegpvm machine at FNAL
 
