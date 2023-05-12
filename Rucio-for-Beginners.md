@@ -1,10 +1,10 @@
 Thanks to Doug Benjamin
 
 
-#   First setup DUNE software on dunegpvm machine at FNAL –
+##   First setup DUNE software on dunegpvm machine at FNAL
 
 
-```source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh```
+> source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
 
   Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org
   Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
