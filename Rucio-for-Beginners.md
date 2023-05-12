@@ -4,63 +4,63 @@ Thanks to Doug Benjamin
 ##   First setup DUNE software on dunegpvm machine at FNAL
 
 
-> source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
+`source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh`
 
-  Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org
-  Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
-
-
-
-#   Then setup the rucio package
-
-```setup rucio ```
+>  Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org
+>  Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 
 
-#   Next get your x509 grid proxy
 
-```kx509```
+##   Then setup the rucio package
 
-#   Next update the grid proxy to add the voms extension
+` setup rucio `
 
-```export ROLE=Analysis
+##   Next get your x509 grid proxy
 
-voms-proxy-init -rfc -noregen -bits 2048 -voms=dune:/dune/Role=$ROLE --valid 120:00```
+`kx509`
 
-#   Check on your moms-proxy
+##   Next update the grid proxy to add the voms extension
 
-```voms-proxy-info -all```
+`export ROLE=Analysis`
+`voms-proxy-init -rfc -noregen -bits 2048 -voms=dune:/dune/Role=$ROLE --valid 120:00`
 
-#   Define your Rucio account name – it should be your FNAL account
+###   Check on your voms-proxy
 
-```export RUCIO_ACCOUNT=<username>```
+`voms-proxy-info -all`
 
-# Check to see if you can authenticate against the Rucio server
+##   Define your Rucio account name – it should be your FNAL account
 
-```rucio whoami```
+`export RUCIO_ACCOUNT=<username>`
+
+## Check to see if you can authenticate against the Rucio server
+
+`rucio whoami`
     
-    created_at : 2021-10-19T20:01:12
-    account    : benjamin
-    status     : ACTIVE
-    email      : None
-    deleted_at : None
-    updated_at : 2021-10-19T20:01:12
-    account_type : USER
-    suspended_at : None
+>     created_at : 2021-10-19T20:01:12
+>     account    : benjamin
+>     status     : ACTIVE
+>     email      : None
+>     deleted_at : None
+>     updated_at : 2021-10-19T20:01:12
+>     account_type : USER
+>     suspended_at : None
 
-# Example: Check which RSE’s the dataset found using the scope and dataset discovered from a Metacat query – for example - dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
+## Example: Check which RSE’s the dataset found using the scope and dataset discovered from a Metacat query
 
-```rucio list-dataset-replicas --deep dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901```
+for example - dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
 
-```DATASET: dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
-+-------------------------+---------+---------+
-| RSE                     |   FOUND |   TOTAL |
-|-------------------------+---------+---------|
-| PRAGUE                  |      60 |      60 |
-| DUNE_ES_PIC             |      60 |      60 |
-| DUNE_CERN_EOS           |      60 |      60 |
-| DUNE_US_FNAL_DISK_STAGE |      60 |      60 |
-| MANCHESTER              |      60 |      60 |
-| DUNE_US_BNL_SDCC        |      60 |      60 |
-+-------------------------+---------+---------+
-```
+`rucio list-dataset-replicas --deep dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901`
+
+> DATASET: dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
+> +-------------------------+---------+---------+
+> | RSE                     |   FOUND |   TOTAL |
+> |-------------------------+---------+---------|
+> | PRAGUE                  |      60 |      60 |
+> | DUNE_ES_PIC             |      60 |      60 |
+> | DUNE_CERN_EOS           |      60 |      60 |
+> | DUNE_US_FNAL_DISK_STAGE |      60 |      60 |
+> | MANCHESTER              |      60 |      60 |
+> | DUNE_US_BNL_SDCC        |      60 |      60 |
+> +-------------------------+---------+---------+
+
 
