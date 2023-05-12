@@ -7,6 +7,7 @@ Thanks to Doug Benjamin
 `source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh`
 
 >  Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org
+
 >  Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 
 
