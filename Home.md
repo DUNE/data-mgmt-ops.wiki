@@ -19,5 +19,7 @@ This is the DUNE data-management-ops wiki
 
 [[List-of-useful-sites-for-monitoring-DUNE-data]]
 
+[[Rucio for Beginners]]
+
 
 
