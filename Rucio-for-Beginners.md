@@ -66,4 +66,7 @@ for example - dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
 >     | DUNE_US_BNL_SDCC        |      60 |      60 |
 >     +-------------------------+---------+---------+
 
+## Example: List the datasets at a given RSE for example `DUNE_ES_PIC`
+
+`rucio list-datasets-rse DUNE_ES_PIC`
 
