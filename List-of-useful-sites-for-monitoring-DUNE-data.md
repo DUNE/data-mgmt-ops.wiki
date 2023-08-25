@@ -36,7 +36,7 @@ Grafana for just DUNE on CERN FTS3: (needs CERN SSO) https://monit-grafana.cern.
 
 MetaCat demo:
                  
- DUNE MetaCat GUI: https://metacat.fnal.gov:9443/dune_meta_demo/app/gui/index
+ DUNE MetaCat GUI: https://metacat.fnal.gov:9443/dune_meta_prod/app/gui/index
  METACAT_AUTH_SERVER_URL=https://metacat.fnal.gov:8143/auth/dune_dev
  METACAT_SERVER_URL=https://metacat.fnal.gov:9443/dune_meta_prod/app
 
