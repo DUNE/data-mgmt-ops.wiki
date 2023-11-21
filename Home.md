@@ -21,7 +21,7 @@ This is the DUNE data-management-ops wiki
 
 [Data Catalog Docs](https://dune.github.io/DataCatalogDocs)
 
-[metacat/dd/Justin documentation pointers](https://dune.github.io/DataCatalogDocs/related.rst)
+[metacat/dd/Justin documentation pointers](https://dune.github.io/DataCatalogDocs/related.html)
 
 [[Rucio for Beginners]]
 
