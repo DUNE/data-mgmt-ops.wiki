@@ -132,6 +132,8 @@ Slack channel https://dunescience.slack.com/archives/C6GFAPG4U
 
 Service Now  https://fermi.servicenowservices.com/wp
 
+Service now service catalog: (restricted) https://fermi.servicenowservices.com/nav_to.do?uri=%2Flist_service_areas.do%3Fdivision%3Dscientific_computing
+
 github area for issues?  DUNE Data Challenge 4
 
 https://github.com/DUNE/dist-comp/labels/Operations
