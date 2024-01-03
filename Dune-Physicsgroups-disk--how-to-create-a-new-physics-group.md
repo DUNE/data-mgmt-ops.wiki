@@ -46,7 +46,7 @@ data-urlencode "fqan=/dune/Role=Beam/Capability=NULL" --data-urlencode "unitname
 
 # Associate the Capability Set with the FQAN
 
-curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "setname=dunebeam" --data-urlencode "unitname=dune" --data-urlencode "role=/dune/Role=Beam/Capability=NULL" https://ferry.fnal.gov:8445/addCapabilitySetToFQAN
+curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "setname=dunebeam" --data-urlencode "unitname=dune" --data-urlencode "role=beam" https://ferry.fnal.gov:8445/addCapabilitySetToFQAN
 
 
 
