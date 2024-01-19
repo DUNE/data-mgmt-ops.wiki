@@ -48,8 +48,9 @@ At CERN this requires
 
 
 ## How to find the locations of a file in EOS if you know the name of the file already:
-## In Rucio/metacat files are specified by <scope>:<filename>
-## For ProtoDUNE II the 4 scopes that matter are vd-coldbox, hd-coldbox, vd-protodune, and hd-protodune
+
+In Rucio/MetaCat files are specified by **scope:filename**
+ For ProtoDUNE II the 4 scopes that matter are vd-coldbox, hd-coldbox, vd-protodune, and hd-protodune
 
 So for instance to find the location of file np02vdcoldbox_raw_run023784_0000_dataflow0_datawriter_0_20240118T140023.hdf5
 
