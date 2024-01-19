@@ -22,10 +22,12 @@ some hex hashes in the directory paths.  Rucio is the way going forward and we w
 
 ##   Next get your x509 grid proxy. 
 
-At CERN this requires
-`kdestroy`
-`kinit <username>@FNAL.GOV`
-`kx509`
+At CERN this requires use on `lxplus7` and doing
+```
+kdestroy
+kinit <username>@FNAL.GOV
+kx509
+```
 
 (it is not necessary to do a voms-proxy-init unless you want to upload files to Rucio, which regular users do not have the rights to do).
 
