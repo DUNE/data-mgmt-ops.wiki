@@ -7,6 +7,8 @@ some hex hashes in the directory paths.  Rucio is the way going forward and we w
 
 ##   First setup DUNE software on lxplus (or any other machine that has cvmfs)
 
+(note at the moment these instructions only work on lxplus7 (rhel7/cc7 machines)because kx509 is only available for cvmfs in that platform)
+
 
 `source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh`
 
