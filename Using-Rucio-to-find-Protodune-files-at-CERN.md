@@ -30,6 +30,7 @@ At CERN this requires use on `lxplus7` and first doing
 ```
 kdestroy
 kinit <username>@FNAL.GOV
+kx509
 ```
 
 (it is not necessary to do a voms-proxy-init unless you want to upload files to Rucio, which regular users do not have the rights to do).
