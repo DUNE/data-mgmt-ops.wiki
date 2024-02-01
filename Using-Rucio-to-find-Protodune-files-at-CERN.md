@@ -5,6 +5,10 @@ The Rucio Documentation: <http://rucio.cern.ch/documentation/>
 Introduction--during the ProtoDUNE II run we will attempt to hold all current data on disk at CERN in the Rucio Storage Element DUNE_CERN_EOS.  This is similar to what was done in ProtoDUNE I except that the directory structure has changed to have 
 some hex hashes in the directory paths.  Rucio is the way going forward and we want to get people used to using it.
 
+As of the writing of this article in January 2024 not all DUNE users yet have read access to Rucio.
+The instructions will not work unless you contact Steven Timm timm@fnal.gov and ask him to add you to Rucio.
+
+
 ##   First setup DUNE software on lxplus (or any other machine that has cvmfs)
 
 (note at the moment these instructions only work on lxplus7 (rhel7/cc7 machines)because kx509 is only available for cvmfs in that platform)
