@@ -9,7 +9,7 @@ As of the writing of this article in January 2024 not all DUNE users yet have re
 The instructions will not work unless you contact Steven Timm timm@fnal.gov and ask him to add you to Rucio.
 
 
-##   First setup DUNE software on lxplus (or any other machine that has cvmfs)
+##   First setup DUNE software on lxplus7 (or any other rhel7 machine that has cvmfs)
 
 (note at the moment these instructions only work on lxplus7 (rhel7/cc7 machines)because kx509 is only available for cvmfs in that platform)
 
@@ -19,7 +19,11 @@ The instructions will not work unless you contact Steven Timm timm@fnal.gov and 
 >     Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org
 >     Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 
+##  Then setup python 3_9, required for rucio v33_3
+` setup python v3_9_15 `
 
+(note if you have dunesw set up already this is the python that comes with that.  Necessary because
+system python on rhel7 machines is too old to work with rucio)
 
 ##   Then setup the rucio package
 
