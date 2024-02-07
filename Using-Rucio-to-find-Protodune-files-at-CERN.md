@@ -102,3 +102,14 @@ for example - dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
 ## Example: List the datasets at a given RSE for example `DUNE_ES_PIC`
 
 `rucio list-datasets-rse DUNE_ES_PIC`
+
+
+
+
+
+## Note Re. Alma 9 machines
+
+The rucio clients for Alma9 machines will officially be distributed via Spack, not ups/upd.
+This work is in progress.  In the meantime you can pip install rucio_clients on a Alma9 machine and get
+a client that works for all but rucio upload/download.
+
