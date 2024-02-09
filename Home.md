@@ -25,5 +25,6 @@ This is the DUNE data-management-ops wiki
 
 [[Rucio for Beginners]]
 
+[[Using Rucio to Find Files at CERN]]
 
 
