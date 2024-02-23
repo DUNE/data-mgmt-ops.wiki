@@ -15,22 +15,22 @@ NP04 monitors: http://localhost:3000/d/ZQf3HyLnz/daq-overview?orgId=1&refresh=5s
 
 **THIS LINK/SITE IS BROKEN** NP02-coldbox logbook  https://np-vd-coldbox-elog.cern.ch/elisa/display  (requires CERN login)
 
+## Ingest and declaration Daemons
 
 Ingest Daemon a.k.a FTS-light3: http://127.0.0.1:8080/ingest-daemon/index (requires proxy see bottom of page)
 (at CERN http://protodune-ftslight7.cern.ch:8088/ingest-daemon/)
 (on FNAL VPN http://protodune-ftslight7.cern.ch:8080/ingest-daemon)
 
 
-**THIS LINK/SITE IS BROKEN, BOTH CERN AND FNAL** Declaration Daemon: http://127.0.0.1:8080/declad/index (requires proxy see bottom of page)
-(at CERN http://protodune-fts-test7.cern.ch:8089/declad/)
-(on FNAL VPN http://protodune-ftslight7.cern.ch:8080/declad)
+### Declan
 
-The above should now be http://127.0.0.1/declad7/index
+http://127.0.0.1/declad7/index
 (at CERN http://protodune-declad7.cern.ch:8089/declad7)
 (on FNAL VPN https://protodune-ftslight7.cern.ch:8080/declad7)
 
 
 Overview of the CERN FTS3 instance:
+
 https://fts3-public.cern.ch:8449/fts3/ftsmon/#/                 
 Grafana for the CERN FTS3 instance: (needs CERN SSO)      
 https://monit-grafana.cern.ch/d/veRQSWBGz/fts-servers-dashboard             
