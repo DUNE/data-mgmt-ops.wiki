@@ -22,7 +22,7 @@ Ingest Daemon a.k.a FTS-light3: http://127.0.0.1:8080/ingest-daemon/index (requi
 (on FNAL VPN http://protodune-ftslight7.cern.ch:8080/ingest-daemon)
 
 
-### Declan
+### Declad
 
 http://127.0.0.1/declad7/index
 (at CERN http://protodune-declad7.cern.ch:8089/declad7)
