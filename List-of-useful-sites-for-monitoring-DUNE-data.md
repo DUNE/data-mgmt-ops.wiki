@@ -3,6 +3,8 @@
 
 ## Raw Data movement
 
+SPS schedule https://ps-sps-coordination.web.cern.ch/ps-sps-coordination/
+
 Master page for np02/np04 daq https://twiki.cern.ch/twiki/bin/view/CENF/DUNEDAQProto
 
 (Note: see below for how to set up proxies that allow external access to CERN sites.)
