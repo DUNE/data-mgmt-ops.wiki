@@ -13,7 +13,8 @@ NP04 ELISA logbook   https://pdsp-elog.cern.ch/elisa/display  (requires CERN log
 
 NP04 monitors: http://localhost:3000/d/ZQf3HyLnz/daq-overview?orgId=1&refresh=5s  or http://np04-srv-009.cern.ch:3000/dashboards (requires onsite or CERN VPN)
 
-**THIS LINK/SITE IS BROKEN** NP02-coldbox logbook  https://np-vd-coldbox-elog.cern.ch/elisa/display  (requires CERN login)
+NP02-coldbox logbook https://np-vd-coldbox-elog.app.cern.ch/elisa/display?logbook=np-vd-coldbox-elog (requires CERN login)
+
 
 ## Ingest and declaration Daemons
 
