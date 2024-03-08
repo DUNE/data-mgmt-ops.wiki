@@ -89,6 +89,8 @@ Maybe I need to join a group?  We may not need this but having some insight is u
 
 ## General monitoring
 
+FNAL systems status: https://fermi.servicenowservices.com/wp?id=evg-service-status (requires SSO)
+
 Fifemon  https://fifemon.fnal.gov/monitor/d/000000004/experiment-overview?from=now-24h&to=now-5m&var-experiment=dune&orgId=1
 
 DUNE CRIC - https://dune-cric.cern.ch/core/experimentsite/list/
