@@ -56,6 +56,10 @@ MetaCat history:
 
  https://dbdata0vm.fnal.gov:8043/service_charts/dune-meta-prod?window=week (SSO)
 
+## Rucio
+
+https://lsvip.fnal.gov/monitor/d/000000002/rucio-operational-overview?orgId=1&from=1709889091063&to=1710254544922
+
 ## Relevant databases
 
 IFBEAM https://dbweb8.fnal.gov:8443/ifbeam/bmon/pdunemon/Display
