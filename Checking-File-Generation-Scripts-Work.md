@@ -1,3 +1,8 @@
+**NOTE** This was only used in the DUNE DC4 Data challenge in 2022.. we have kept the scripts in case
+we ever need them again but we haven't used them since.  By the time the data challenge was done we had the scripts on all four machines.;
+
+
+
 Three of the four np04-srv-xxx machines are programmed via crontab to generate sets of data files
 at certain intervals using shell scripts. These shell scripts all run as the "np04daq" user.  The scripts
 all live in ~np04daq/dc4/bin.  The initial data samples all live in /data0/dc4/sample on the
