@@ -13,10 +13,6 @@ This is the DUNE data-management-ops wiki
 
 [[Checking Rucio Works]]
 
-[[Legacy FTS Light]]
-
-[[Legacy FTS Support]]
-
 [[List-of-useful-sites-for-monitoring-DUNE-data]]
 
 [Data Catalog Docs](https://dune.github.io/DataCatalogDocs)
