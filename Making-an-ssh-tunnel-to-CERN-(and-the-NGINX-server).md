@@ -1,6 +1,6 @@
 ```
 
-ssh -l <username> lxplus.cern.ch -L 8080:protodune-ftslight7.cern.ch:8080
+ssh -l <username> lxplus.cern.ch -L 8080:protodune-gw.cern.ch:8080
 
 ```
 
