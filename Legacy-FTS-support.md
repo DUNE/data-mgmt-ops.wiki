@@ -1,3 +1,7 @@
+The legacy Fermi FTS servers protodune-fts-np04 and protodune-fts-np02 have now 
+been decommissioned.. this page is only for historical reference now.
+
+
 There are two production FTS servers (Fermi FTS)
 
 protodune-fts-np04.cern.ch (for NP04) and protodune-fts-np02.cern.ch (for NP02)
