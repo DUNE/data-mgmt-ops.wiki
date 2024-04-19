@@ -1,11 +1,24 @@
+<!--
 ## Shell scripts to copy files and create metadata:
 On np04-srv-002 and np04-srv-003.
 In directory ~np04daq/dc4/bin
 One copy each for "np02 coldbox bottom electronics", "np02 coldbox top electronics" and "protodune-hd mc"
 Data files get put into /data0/dc4.
+-->
 
 ## Ingest daemon
-For data challenge runs the ingest daemon is on protodune-ftslight7.cern.ch
+protodune-ingestd-np02.cern.ch
+This one currently set to look at all of np04-srv-001 through np04-srv-005 /data?/transfer_test
+for purposes of the dress rehearsal.  dumps data to /eos/experiment/neutplatform/protodune/dune/test/dropbox
+Local URL visible only from CERN http://protodune-ingestd-np02.cern.ch:8086/ingest-daemon-np02/
+
+protodune-ingestd-np04.cern.ch
+This one currently set to look at all the main data areas np04-srv-001 through np04-srv-005, /data? 
+top level directories.  Once dress rehearsal is done we will configure it to look at 002 through 005 and change the
+above protodune-ingestd-np02.cern.ch to read np04-srv-001 only where all the  np02 coldbox is coming from.
+Currently dumps data to /eos/experiment/neutplatform/protodune/dune/dropbox/np02. (have to change this)
+local URL visible only from CERN http://protodune-ingestd-np04.cern.ch:8094/ingest-daemon-np04/
+
 At CERN can be accessed directly http://protodune-ftslight7.cern.ch:8088/ingest-daemon
 Within Fermilab VPN can be accessed http://protodune-ftslight7.cern.ch:8080/ingest-daemon
 (this is the NGINX server)
