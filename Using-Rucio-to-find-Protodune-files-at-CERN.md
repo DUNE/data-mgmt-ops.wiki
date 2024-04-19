@@ -5,8 +5,7 @@ The Rucio Documentation: <http://rucio.cern.ch/documentation/>
 Introduction--during the ProtoDUNE II run we will attempt to hold all current data on disk at CERN in the Rucio Storage Element DUNE_CERN_EOS.  This is similar to what was done in ProtoDUNE I except that the directory structure has changed to have 
 some hex hashes in the directory paths.  Rucio is the way going forward and we want to get people used to using it.
 
-As of the writing of this article in January 2024 not all DUNE users yet have read access to Rucio.
-The instructions will not work unless you contact Steven Timm timm@fnal.gov and ask him to add you to Rucio.
+All current members of the DUNE VOMS now have read access to rucio.  
 
 
 ##   First setup DUNE software on lxplus7 (or any other rhel7 machine that has cvmfs)
@@ -59,6 +58,16 @@ kx509
 >     updated_at : 2021-10-19T20:01:12
 >     account_type : USER
 >     suspended_at : None
+
+## Rucio Alma9 instructions
+
+There is a full working rucio, metacat, and data dispatcher client in Spack.  
+
+. /cvmfs/fermilab.opensciencegrid.org/packages/common/setup-env.sh
+spack load r-m-dd-config/w7kcz6r experiment=dune
+
+The r-m-dd config package sets up rucio and metacat and sets all the environment variables necessary
+
 
 
 ## How to find the locations of a file in EOS if you know the name of the file already:
