@@ -1,3 +1,7 @@
+Legacy FTS Light has now been decommissioned, this page has just historical value now.
+
+
+
 FTS-light legacy server is at np04-srv-024.cern.ch
 
 Log into np04data account
