@@ -4,7 +4,7 @@ ssh -l <username> lxplus.cern.ch -L 8080:protodune-gw.cern.ch:8080
 
 ```
 
-protodune-ftslight7.cern.ch is both our Ingest Daemon and our NGINX server
+protodune-gw.cern.ch is our NGINX server
 behind which all other services are proxied.  Its NGINX port 8080 is by default
 open to all machines at FNAL and CERN.
 
