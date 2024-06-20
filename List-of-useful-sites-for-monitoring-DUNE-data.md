@@ -3,6 +3,10 @@
 https://github.com/DUNE/FAQ/projects/1
 
 
+## SPS status
+
+https://op-webtools.web.cern.ch/vistar/?usr=SPS1
+
 ## Raw Data movement
 
 SPS schedule https://ps-sps-coordination.web.cern.ch/ps-sps-coordination/
