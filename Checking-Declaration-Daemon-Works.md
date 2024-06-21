@@ -27,7 +27,7 @@ To restart it
 
 ```
 
-cd /home/np04data/declad/bin
+cd /home/np04data/declad
 ./start.sh
 
 ```
@@ -35,9 +35,9 @@ The logs are all in the "logs" directory
 
 State can be read from the web UI
 
-* CERN. http://protodune-fts-test7.cern.ch:8089/declad/
-* FNAL. http://protodune-ftslight7.cern.ch:8080/declad/
-* Elsewhere http://127.0.0.1/declad (with ssh tunnel through lxplus)
+* Everywhere: http://protodune-gw.cern.ch:8080/declad-np02/
+* Everywhere: http://protodune-gw.cern.ch:8080/declad-np04/
+
 
 If nothing is happening:
 Check the logs, look for metacat errors
