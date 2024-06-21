@@ -63,7 +63,7 @@ kx509
 
 There is a full working rucio, metacat, and data dispatcher client in Spack.  
 
-. /cvmfs/fermilab.opensciencegrid.org/packages/common/setup-env.sh
+. /cvmfs/larsoft.opensciencegrid.org/packages/common/setup-env.sh
 spack load r-m-dd-config/w7kcz6r experiment=dune
 
 The r-m-dd config package sets up rucio and metacat and sets all the environment variables necessary
@@ -118,7 +118,5 @@ for example - dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
 
 ## Note Re. Alma 9 machines
 
-The rucio clients for Alma9 machines will officially be distributed via Spack, not ups/upd.
-This work is in progress.  In the meantime you can pip install rucio_clients on a Alma9 machine and get
-a client that works for all but rucio upload/download.
+On Alma9 machine 
 
