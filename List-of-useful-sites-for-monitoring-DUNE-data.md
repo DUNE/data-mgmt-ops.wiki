@@ -140,6 +140,8 @@ DUNE FTS monitoring: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/
 
 protoDUNE data pipeline monitoring: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/21a10bf0-0226-11ef-b9ca-6fc4e3f16d60
 
+DAQ machines storage usage: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60
+
 ## Job monitoring
 
 (Heidi’s old link https://wiki.dunescience.org/wiki/Useful_Production_Links)
