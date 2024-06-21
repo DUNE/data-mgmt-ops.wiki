@@ -3,6 +3,8 @@ This is the DUNE data-management-ops wiki
 
 [[Location of key ProtoDUNE Data Management Services]]
 
+[[Log-Book-‐-Data-Managment-ops]]
+
 [[Checking File Generation Scripts Work]]
 
 [[Checking Ingest Daemon Works]]
