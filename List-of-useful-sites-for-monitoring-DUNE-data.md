@@ -43,6 +43,12 @@ Grafana for the CERN FTS3 instance: (needs CERN SSO)
 https://monit-grafana.cern.ch/d/veRQSWBGz/fts-servers-dashboard             
 Grafana for just DUNE on CERN FTS3: (needs CERN SSO) https://monit-grafana.cern.ch/d/veRQSWBGz/fts-servers-dashboard?orgId=25&var-group_by=vo&var-vo=dune&var-src_country=All&var-dst_country=All&var-src_site=All&var-source_se=All&var-dst_site=All&var-dest_se=All&var-fts_server=All&var-staging=All&var-bin=1h&var-dest_hostname=All&var-source_hostname=All
 
+### IngestD and DeclaD status monitoring offsite
+
+IngestD: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/28002070-2f54-11ef-b9ca-6fc4e3f16d60
+
+DeclaD: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/c97984b0-2f53-11ef-b9ca-6fc4e3f16d60
+
 ## Metacat 
 
 MetaCat demo:
@@ -130,11 +136,17 @@ Dcache network  https://mrtg.fnal.gov/weathermap/wx-protodune.html (requires pro
 
 ESNET plot https://my.es.net/oscars/view/RR94 (changed from the previous /P6FG)
 
+DUNE FTS monitoring: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/c9268890-749c-11ee-a635-c11ccc9f77dd
+
+protoDUNE data pipeline monitoring: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/21a10bf0-0226-11ef-b9ca-6fc4e3f16d60
+
 ## Job monitoring
 
 (Heidi’s old link https://wiki.dunescience.org/wiki/Useful_Production_Links)
 
 JustIn https://justin.dune.hep.ac.uk/docs/
+
+JustIn monitoring from JustIn db: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/4717b1e0-175c-11ef-b9ca-6fc4e3f16d60
 
 POMS https://pomsgpvm01.fnal.gov/poms/show_campaigns
 
