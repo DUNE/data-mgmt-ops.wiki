@@ -29,7 +29,7 @@ Can verify the GUI is running by
 * CERN:  http://protodune-ingestd-np04.cern.ch:8086/ingest-daemon-np02
 
 
-* FNAL:  http://protodune-gw.cern.ch:8080/ingest-daemon-np04
+* Everywhere:  http://protodune-gw.cern.ch:8080/ingest-daemon-np04
 * FNAL:  http://protodune-gw.cern.ch:8080/ingest-daemon-np02
 
 * Elsewhere:  http://127.0.0.1:8080/ingest-daemon-np04
