@@ -1,12 +1,16 @@
-The Declaration Daemon for the Data Challenge 4 lives on protodune-fts-test7.cern.ch 
-and runs as user "np04data". All data challenge operations personnel should be able to log into
+The Declaration Daemon lives on machines protodune-declad-np04.cern.ch and protodune-declad-np02.cern.ch
+and runs as user "np04data". All DUNE data management operations personnel should be able to log into
 this VM as root and as np04data.
 
-The Declaration Daemon copies the file to the anticipated location in EOS where it will be stored by rucio.
-It then declares to SAM, MetaCat, and Rucio in that order.  Once it has made the Rucio rule to 
-send the file to Fermilab it won't do anything more.
+There are two declaration daemons, protodune-declad-np04 and protodune-declad-np02.  Despite their names either
+one of them can and sometimes does process data from each experiment
 
-It is configured to watch the dropbox /eos/experiment/neutplatform/protodune/dune/test/dropbox
+The Declaration Daemon copies the file to the anticipated location in EOS where it will be stored by rucio.
+It then declares to SAM, MetaCat, and Rucio in that order.  The daemons are currently configured to make rules to send
+data to CERN_PDUNE_CASTOR (now CTA tape), DUNE_CERN_EOS (local disk at CERN), and FNAL_DCACHE. (tape-backed r-w pool at fermilab)
+
+It is configured to watch the dropbox /eos/experiment/neutplatform/protodune/dune/dropbox/np04 
+and /eos/experiment/neutplatform/protodune/dune/dropbox/np02
 
 It processes all files in said dropbox which have a data file and a json file.
 
