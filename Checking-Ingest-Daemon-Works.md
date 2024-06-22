@@ -25,10 +25,10 @@ If you need to stop it, just kill the Mover.py process
 
 Can verify the GUI is running by
 
-* Everywhere:  http://protodune-gw.cern.ch:8080/ingest-daemon-np04
-* Everywhere:  http://protodune-gw.cern.ch:8080/ingest-daemon-np02
+* CERN and Fermilab:  http://protodune-gw.cern.ch:8080/ingest-daemon-np04
+* CERN and Fermilab:  http://protodune-gw.cern.ch:8080/ingest-daemon-np02
 
-
+Elsewhere have to tunnel 
 
 
 Look at the Charts section to see recent transfers.
