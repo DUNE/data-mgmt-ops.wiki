@@ -9,17 +9,17 @@ Data files get put into /data0/dc4.
 ## Ingest daemons
 protodune-ingestd-np02.cern.ch:
 
-This one currently set to look at all of np04-srv-001 through np04-srv-005 /data?/transfer_test
-for purposes of the dress rehearsal.  
-Dumps data to /eos/experiment/neutplatform/protodune/dune/test/dropbox
+This one currently set to look at all /data areas of  np04-srv-001 and  np04-srv-005   
+Dumps data to /eos/experiment/neutplatform/protodune/dune/dropbox/np02
 Local URL visible only from CERN http://protodune-ingestd-np02.cern.ch:8086/ingest-daemon-np02/
-Within Fermilab VPN can be accessed http://protodune-gw.cern.ch:8080/ingest-daemon-np02/ 
+Within Fermilab VPN and at CERN can be accessed http://protodune-gw.cern.ch:8080/ingest-daemon-np02/ 
+Despite its name, almost all of the NP04 beam data is coming through np04-srv-005 so we expect
+this ingest daemon to be the more used one of the two.
 
 protodune-ingestd-np04.cern.ch:
 
-This one currently set to look at all the main data areas np04-srv-001 through np04-srv-005, /data? 
-top level directories.  Once dress rehearsal is done we will configure it to look at 002 through 005 and change the
-above protodune-ingestd-np02.cern.ch to read np04-srv-001 only where all the  np02 coldbox is coming from.
+This one currently set to look at all the main data areas np04-srv-002 through np04-srv-004, /data? 
+top level directories.  
 Currently dumps data to /eos/experiment/neutplatform/protodune/dune/dropbox/np02. 
 local URL visible only from CERN http://protodune-ingestd-np04.cern.ch:8094/ingest-daemon-np04/
 
@@ -46,7 +46,7 @@ Reading the /eos/experiment/neutplatform/protodune/dune/test/dropbox directory.
 which is the place where all the dress rehearsal data is coming.
 
 At CERN can be accessed directly http://protodune-declad-np04.cern.ch:8089/declad-np04/
-on Fermi VPN can be accessed http://protodune-gw.cern.ch:8080/declad-np04/
+on Fermi VPN (and at CERN) can be accessed http://protodune-gw.cern.ch:8080/declad-np04/
 anywhere else via ssh tunnel as above
 http://127.0.0.1:8080/declad-np04/
 
