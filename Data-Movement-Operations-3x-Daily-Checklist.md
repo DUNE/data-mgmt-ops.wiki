@@ -13,7 +13,7 @@ If failures are seen in these plots then follow instructions in [[Checking Inges
 
 If problems are seen in the Declaration Daemon follow instructions here [[Checking Declaration Daemon Works]].  In particular investigate if any files are quarantined.
 
-* Check quota dashboard to see if anything is close to quota.  [Edinburgh Quota Dashboard](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-3d,to:now)))]
+* Check quota dashboard to see if anything is close to quota.  [Edinburgh Quota Dashboard](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-3d,to:now)))
 
 * Do following Metacat query:
 <pre>
