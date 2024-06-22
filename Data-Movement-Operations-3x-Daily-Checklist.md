@@ -1,15 +1,15 @@
 # Data Movement Operations 3x Daily Checklist
 
-* Look at Edinburgh FTS monitoring dashboard.  Check for FTS3 failures
-[Edinburgh FTS3 Dashboard](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-3d,to:now)))
+*  Look at Edinburgh FTS monitoring dashboard.  Check for FTS3 failures
+* [Edinburgh FTS3 Dashboard](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-3d,to:now)))
 
-** Check for Ingest and Declaration Daemon failures 
+* Check for Ingest and Declaration Daemon failures 
 
-***[Ingest Daemon Elasticsearch](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/28002070-2f54-11ef-b9ca-6fc4e3f16d60?_g=(filters:!()))  
+* [Ingest Daemon Elasticsearch](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/28002070-2f54-11ef-b9ca-6fc4e3f16d60?_g=(filters:!()))  
 
-***[Declaration Daemon ElasticSearch](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/c97984b0-2f53-11ef-b9ca-6fc4e3f16d60?_g=(filters:!()))
+* [Declaration Daemon ElasticSearch](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/c97984b0-2f53-11ef-b9ca-6fc4e3f16d60?_g=(filters:!()))
 
-** Check quota dashboard to see if anything is close to quota.  [Edinburgh Quota Dashboard](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-3d,to:now)))]
+* Check quota dashboard to see if anything is close to quota.  [Edinburgh Quota Dashboard](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-3d,to:now)))]
 
 * Do following Metacat query:
 <pre>
