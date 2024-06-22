@@ -5,11 +5,11 @@
 
 ** Check for Ingest and Declaration Daemon failures 
 
-***[[Edinburgh Ingestd_logs dashboard][https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/28002070-2f54-11ef-b9ca-6fc4e3f16d60?_g=(filters:!())]]
+***[Ingest Daemon Elasticsearch](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/28002070-2f54-11ef-b9ca-6fc4e3f16d60?_g=(filters:!()))  
 
-***[[Edinburgh Declad_logs dashboard][https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/c97984b0-2f53-11ef-b9ca-6fc4e3f16d60?_g=(filters:!())]]
+***[Declaration Daemon ElasticSearch](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/c97984b0-2f53-11ef-b9ca-6fc4e3f16d60?_g=(filters:!()))
 
-** Check quota dashboard to see if anything is close to quota.  [[Edinburgh Quota Dashboard][https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-3d,to:now))]]
+** Check quota dashboard to see if anything is close to quota.  [Edinburgh Quota Dashboard](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-3d,to:now)))]
 
 * Do following Metacat query:
 <pre>
