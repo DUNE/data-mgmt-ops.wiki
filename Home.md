@@ -11,6 +11,8 @@ This is the DUNE data-management-ops wiki
 
 [[Checking Declaration Daemon Works]]
 
+[[Making an ssh tunnel to CERN (and the NGINX server)]]
+
 [[Checking FTS3 Works]]
 
 [[Checking Rucio Works]]
