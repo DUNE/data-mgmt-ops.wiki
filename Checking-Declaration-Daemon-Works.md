@@ -9,8 +9,8 @@ The Declaration Daemon copies the file to the anticipated location in EOS where 
 It then declares to SAM, MetaCat, and Rucio in that order.  The daemons are currently configured to make rules to send
 data to CERN_PDUNE_CASTOR (now CTA tape), DUNE_CERN_EOS (local disk at CERN), and FNAL_DCACHE. (tape-backed r-w pool at fermilab)
 
-It is configured to watch the dropbox /eos/experiment/neutplatform/protodune/dune/dropbox/np04 
-and /eos/experiment/neutplatform/protodune/dune/dropbox/np02
+It is configured to watch the dropbox /eos/experiment/neutplatform/protodune/dune/dropbox/np04  ( protodune-declad-np04)
+and /eos/experiment/neutplatform/protodune/dune/dropbox/np02 (protodune-declad-np02)
 
 It processes all files in said dropbox which have a data file and a json file.
 
@@ -35,8 +35,11 @@ The logs are all in the "logs" directory
 
 State can be read from the web UI
 
-* Everywhere: http://protodune-gw.cern.ch:8080/declad-np02/
-* Everywhere: http://protodune-gw.cern.ch:8080/declad-np04/
+* CERN and Fermilab: http://protodune-gw.cern.ch:8080/declad-np02/
+* CERN and Fermilab: http://protodune-gw.cern.ch:8080/declad-np04/
+
+Everywhere else make an ssh tunnel.
+
 
 
 If nothing is happening:
