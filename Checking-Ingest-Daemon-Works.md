@@ -28,11 +28,14 @@ Can verify the GUI is running by
 * CERN and Fermilab:  http://protodune-gw.cern.ch:8080/ingest-daemon-np04
 * CERN and Fermilab:  http://protodune-gw.cern.ch:8080/ingest-daemon-np02
 
-Elsewhere have to tunnel 
+Elsewhere have to tunnel as described here [[Making an ssh tunnel to CERN (and the NGINX server)]]
+
+* Everywhere else: http://127.0.0.1:8080/ingest-daemon-np04
+* Everywhere else: http://127.0.0.1:8080/ingest-daemon-np02
 
 
 Look at the Charts section to see recent transfers.
-note that the graphs show US time by default.
+note that the graphs show your local timezone by default, whereas the logs show everything in UTC.
 
 Logs are in the same working directory plus also in /tmp/ingest-daemon.log
 
