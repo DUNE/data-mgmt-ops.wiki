@@ -38,7 +38,9 @@ State can be read from the web UI
 * CERN and Fermilab: http://protodune-gw.cern.ch:8080/declad-np02/
 * CERN and Fermilab: http://protodune-gw.cern.ch:8080/declad-np04/
 
-Everywhere else make an ssh tunnel.
+Everywhere else make an ssh tunnel. following instructions here [[Making an ssh tunnel to CERN (and the NGINX server)]]
+* http://127.0.0.1:8080/declad-np02/
+* http://127.0.0.1:8080/declad-np04/
 
 
 
@@ -49,7 +51,7 @@ May need to do a metacat login (but note that one is done for you automatically 
 
 ```
 export X509_USER_PROXY=/tmp/x509up_u102798
-metacat -s https://metacat.fnal.gov:9443/dune_meta_demo/app -a https://metacat.fnal.gov:8143/auth/dune  auth login -m x509 dunepro 
+metacat -s https://metacat.fnal.gov:9443/dune_meta_prod/app -a https://metacat.fnal.gov:8143/auth/dune  auth login -m x509 dunepro 
 
 ```
-If the above fails then metacat could be down, contact Igor Mandrichenko.
+If the above fails then metacat could be down, file a service desk ticket at https://fermi.servicenowservices.com
