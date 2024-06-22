@@ -29,5 +29,7 @@ Would be nice to incorporate this query into the dashboard.
 rucio list-rules --account=dunepro | grep FNAL_DCACHE | grep -v OK | grep 'today's date'
 </pre>
 
+* Check the main FTS3 page. [CERN FTS3 Main Status Page](https://fts3-public.cern.ch:8449/fts3/ftsmon/#/?vo=dune&source_se=&dest_se=&time_window=6)
+
 
 
