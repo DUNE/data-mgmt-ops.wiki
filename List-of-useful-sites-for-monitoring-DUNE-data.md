@@ -15,25 +15,11 @@ Master page for np02/np04 daq https://twiki.cern.ch/twiki/bin/view/CENF/DUNEDAQP
 
 (Note: see below for how to set up proxies that allow external access to CERN sites.)
 
-NP04 ELISA logbook   https://pdsp-elog.cern.ch/elisa/display  (requires CERN login)
-
-NP04 monitors: http://localhost:3000/d/ZQf3HyLnz/daq-overview?orgId=1&refresh=5s  or http://np04-srv-009.cern.ch:3000/dashboards (requires onsite or CERN VPN)
+NP04 ELISA logbook   https://pdsp-elog.app.cern.ch/elisa/display  (requires CERN login and membership in an E-group.)
 
 NP02-coldbox logbook https://np-vd-coldbox-elog.app.cern.ch/elisa/display?logbook=np-vd-coldbox-elog (requires CERN login)
 
 
-## Ingest and declaration Daemons
-
-Ingest Daemon a.k.a FTS-light3: http://127.0.0.1:8080/ingest-daemon/index (requires proxy see bottom of page)
-(at CERN http://protodune-ftslight7.cern.ch:8088/ingest-daemon/)
-(on FNAL VPN http://protodune-ftslight7.cern.ch:8080/ingest-daemon)
-
-
-### Declad
-
-http://127.0.0.1/declad7/index
-(at CERN http://protodune-declad7.cern.ch:8089/declad7)
-(on FNAL VPN https://protodune-ftslight7.cern.ch:8080/declad7)
 
 
 Overview of the CERN FTS3 instance:
@@ -129,8 +115,6 @@ SAM project monitoring  https://samweb.fnal.gov:8483/station_monitor/dune/statio
 Data Dispatcher project monitoring https://metacat.fnal.gov:9443/dune/dd/gui/P/projects
 
 Enstore monitoring https://www-stken.fnal.gov/enstore/encp_enstore_system.html
-
-FNAL FTS http://dunesamgpvm01.fnal.gov:8787/fts/status  (requires proxy or VPN)
 
 Dcache network  https://mrtg.fnal.gov/weathermap/wx-protodune.html (requires proxy or VPN)
 
