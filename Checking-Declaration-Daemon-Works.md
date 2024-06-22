@@ -55,3 +55,7 @@ metacat -s https://metacat.fnal.gov:9443/dune_meta_prod/app -a https://metacat.f
 
 ```
 If the above fails then metacat could be down, file a service desk ticket at https://fermi.servicenowservices.com
+
+If a declare to Rucio fails then the file will probably be quarantined and it and its json file will be put in the quarantine subdirectory of the dropbox.
+
+Note that the declaration daemon only scans the explicit directory of its dropbox and not all the subdirectories.
