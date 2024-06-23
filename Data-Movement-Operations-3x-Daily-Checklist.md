@@ -33,3 +33,5 @@ rucio list-rules --account=dunepro | grep FNAL_DCACHE | grep -v OK | grep 'today
 
 * Check the main Justin AWT Page, look for storage element failures.  [Justin AWT Testing Page](https://justin.dune.hep.ac.uk/dashboard/?method=show-workflow&workflow_id=2382)
 
+* Check main Fermilab dCache page [Fermilab dCache pools ](https://fndca.fnal.gov:22880/pools/list/PoolManager//protoDUNEPools/spaces)
+Check to make sure in the protoDUNE pools that we don't have a lot of precious files building up.
