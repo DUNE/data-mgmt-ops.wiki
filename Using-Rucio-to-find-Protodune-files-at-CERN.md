@@ -10,7 +10,7 @@ All current members of the DUNE VOMS now have read access to rucio.
 
 ##   First setup DUNE software on lxplus7 (or any other rhel7 machine that has cvmfs)
 
-(note at the moment these instructions only work on lxplus7 (rhel7/cc7 machines)because kx509 is only available for cvmfs in that platform)
+These instructions should still work inside the stock DUNE RHEL7 container.
 
 
 `source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh`
@@ -65,8 +65,10 @@ There is a full working rucio, metacat, and data dispatcher client in Spack.
 
 . /cvmfs/larsoft.opensciencegrid.org/spack-packages/setup-env.sh
 spack load r-m-dd-config/w7kcz6r experiment=dune
+spack load kx509
 
 The r-m-dd config package sets up rucio and metacat and sets all the environment variables necessary
+
 
 
 
@@ -116,7 +118,4 @@ for example - dc4-vd-coldbox-bottom:dc4-vd-coldbox-bottom_307151901
 
 
 
-## Note Re. Alma 9 machines
-
-On Alma9 machine 
 
