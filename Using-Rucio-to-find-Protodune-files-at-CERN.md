@@ -63,9 +63,9 @@ kx509
 
 There is a full working rucio, metacat, and data dispatcher client in Spack.  
 
-. /cvmfs/larsoft.opensciencegrid.org/spack-packages/setup-env.sh
-spack load r-m-dd-config/w7kcz6r experiment=dune
-spack load kx509
+`. /cvmfs/larsoft.opensciencegrid.org/spack-packages/setup-env.sh `
+`spack load r-m-dd-config/w7kcz6r experiment=dune `
+`spack load kx509 `
 
 The r-m-dd config package sets up rucio and metacat and sets all the environment variables necessary
 
