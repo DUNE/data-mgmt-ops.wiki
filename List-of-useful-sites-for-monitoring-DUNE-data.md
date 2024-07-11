@@ -13,6 +13,10 @@ https://github.com/DUNE/data-mgmt-ops/issues
 
 https://op-webtools.web.cern.ch/vistar/?usr=SPS1
 
+## "Good" run spreadsheet
+
+https://docs.google.com/spreadsheets/d/1bTdywP9Su6CpDDTM-genIAIR-Lw3MwsL2mA6p67KBPM/edit?gid=0#gid=0
+
 ## Raw Data movement
 
 SPS schedule https://ps-sps-coordination.web.cern.ch/ps-sps-coordination/
