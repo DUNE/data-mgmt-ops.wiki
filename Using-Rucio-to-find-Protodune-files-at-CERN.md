@@ -44,6 +44,20 @@ kx509
 
 (it is not necessary to do a voms-proxy-init unless you want to upload files to Rucio, which regular users do not have the rights to do).
 
+### alternate solution on lxplus with apptainer:
+
+If running the fermilab apptainer on lxplus (alma9)
+
+**Before** you launch the apptainer
+
+```
+kdestroy
+kinit <username>@FNAL.GOV
+kx509
+```
+
+then launch the apptainer and things should work. 
+
 ##   Define your Rucio account name – it should be your FNAL account
 
 `export RUCIO_ACCOUNT=<username>`
