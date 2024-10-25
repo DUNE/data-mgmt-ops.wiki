@@ -11,7 +11,7 @@ This is the DUNE data-management-ops wiki
 
 [[Checking Declaration Daemon Works]]
 
-[Declad for merged data](https://github.com/DUNE/data-mgmt-ops/wiki/Declad-for-declaration-of-output-from-merging-jobs.)
+[Declad for merged data](https://github.com/DUNE/data-mgmt-ops/wiki/Declad-for-declaration-of-output-from-merging-jobs)
 
 [[Making an ssh tunnel to CERN (and the NGINX server)]]
 
