@@ -10,7 +10,7 @@ Directory with run.sh, start.sh, stop.sh shell scripts and configuration file (c
 
 The log file directory : **/exp/dune/app/home/dunepro/2x2_Minerva/declad_merging/logs**
 
-The dropbox location:  ** /pnfs/dune/scratch/dunepro/dropbox/merging/**
+The dropbox location:  **/pnfs/dune/scratch/dunepro/dropbox/merging/**
 
 _Note: declad is currently configured to process *.root files only_
 
