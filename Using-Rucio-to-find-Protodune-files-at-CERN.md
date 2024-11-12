@@ -2,13 +2,15 @@ Thanks to Steven Timm
 
 The Rucio Documentation: <http://rucio.cern.ch/documentation/>
 
-Introduction--during the ProtoDUNE II run we will attempt to hold all current data on disk at CERN in the Rucio Storage Element DUNE_CERN_EOS.  This is similar to what was done in ProtoDUNE I except that the directory structure has changed to have 
+Introduction--during the ProtoDUNE II run we attempted to hold all current raw data on disk at CERN in the Rucio Storage Element DUNE_CERN_EOS.  However, the bulk of data that was taken forced us to spread it out over a large number of sites. This is similar to what was done in ProtoDUNE I except that the directory structure has changed to have 
 some hex hashes in the directory paths.  Rucio is the way going forward and we want to get people used to using it.
 
 All current members of the DUNE VOMS now have read access to rucio.  
 
+## For running inside SL7 apptainer container:
 
-##   First setup DUNE software on lxplus7 (or any other rhel7 machine that has cvmfs)
+Follow the https://wiki.dunescience.org/wiki/SL7_to_Alma9_conversion instructions
+
 
 These instructions should still work inside the stock DUNE RHEL7 container.
 
@@ -35,14 +37,15 @@ setup kx509
 
 One can get their grid proxy by doing `kx509` with a valid kerberos ticket.
 
-At CERN this requires use on `lxplus7` and first doing
 ```
 kdestroy
 kinit <username>@FNAL.GOV
 kx509
 ```
 
-(it is not necessary to do a voms-proxy-init unless you want to upload files to Rucio, which regular users do not have the rights to do).
+If you want to read files anywhere other than CERN you will also have to do a voms-proxy-init
+
+voms-proxy-init -voms dune:/dune/Role=Analysis -noregen
 
 ### alternate solution on lxplus with apptainer:
 
@@ -82,8 +85,7 @@ There is a full working rucio, metacat, and data dispatcher client in Spack.
 ```
 . /cvmfs/larsoft.opensciencegrid.org/spack-packages/setup-env.sh
 spack load r-m-dd-config experiment=dune
-##alternate spack command for a specific hash of the r-m-dd config package
-##spack load w7kcz6r experiment=dune
+
 spack load kx509
 ```
 
