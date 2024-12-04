@@ -5,15 +5,15 @@
 
 * Check for Ingest and Declaration Daemon failures 
 
-* [Ingest Daemon Elasticsearch](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/28002070-2f54-11ef-b9ca-6fc4e3f16d60?_g=(filters:!()))  
+* [Ingest Daemon Elasticsearch](https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6f900f50-96af-11ef-9cae-a367e6bca690)  
 
 If failures are seen in these plots then follow instructions in [[Checking Ingest Daemon works]]
 
-* [Declaration Daemon ElasticSearch](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/c97984b0-2f53-11ef-b9ca-6fc4e3f16d60?_g=(filters:!())). 
+* [Declaration Daemon ElasticSearch](https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/8cf42b30-96af-11ef-9cae-a367e6bca690). 
 
 If problems are seen in the Declaration Daemon follow instructions here [[Checking Declaration Daemon Works]].  In particular investigate if any files are quarantined.
 
-* Check quota dashboard to see if anything is close to quota.  [Edinburgh Quota Dashboard](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-3d,to:now)))
+* Check quota dashboard to see if anything is close to quota.  [Edinburgh Quota Dashboard](https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/4abcdc70-a6b4-11ef-a768-ef281bee2aed)
 
 * Do following Metacat query:
 <pre>
