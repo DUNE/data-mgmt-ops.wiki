@@ -1,7 +1,7 @@
 # Data Movement Operations 3x Daily Checklist
 
 *  Look at Edinburgh FTS monitoring dashboard.  Check for FTS3 failures
-* [Edinburgh FTS3 Dashboard](https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-3d,to:now)))
+* [Edinburgh FTS3 Dashboard](https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/62f5d1e0-b25b-11ef-a768-ef281bee2aed)
 
 * Check for Ingest and Declaration Daemon failures 
 
