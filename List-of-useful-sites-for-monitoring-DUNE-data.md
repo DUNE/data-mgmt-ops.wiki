@@ -37,9 +37,9 @@ Grafana for just DUNE on CERN FTS3: (needs CERN SSO) https://monit-grafana.cern.
 
 ### IngestD and DeclaD status monitoring offsite
 
-IngestD: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/28002070-2f54-11ef-b9ca-6fc4e3f16d60
+IngestD: https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6f900f50-96af-11ef-9cae-a367e6bca690
 
-DeclaD: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/c97984b0-2f53-11ef-b9ca-6fc4e3f16d60
+DeclaD: https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/8cf42b30-96af-11ef-9cae-a367e6bca690
 
 ## Metacat 
 
@@ -114,7 +114,7 @@ Perfsonar: https://psmad.opensciencegrid.org/maddash-webui/index.cgi?dashboard=D
 ## Offline Data transfer and storage monitoring
 
 Rucio monitor
-https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/7eb1cea0-ca5e-11ea-b9a5-15b75a959b33?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-1d,to:now))
+https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/70a0baa0-8a3b-11ef-9dc8-5d2d451cf204
 
 SAM project monitoring  https://samweb.fnal.gov:8483/station_monitor/dune/stations/dune/projects
 
@@ -126,11 +126,11 @@ Dcache network  https://mrtg.fnal.gov/weathermap/wx-protodune.html (requires pro
 
 ESNET plot https://my.es.net/oscars/view/RR94 (changed from the previous /P6FG)
 
-DUNE FTS monitoring: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/c9268890-749c-11ee-a635-c11ccc9f77dd
+DUNE FTS monitoring: **will be updated from Edinburgh Opensearch soon**
 
-protoDUNE data pipeline monitoring: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/21a10bf0-0226-11ef-b9ca-6fc4e3f16d60
+protoDUNE data pipeline monitoring: https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/721a7fd0-a77b-11ef-a768-ef281bee2aed
 
-DAQ machines storage usage: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6a95ab70-04da-11ef-b9ca-6fc4e3f16d60
+DAQ machines storage usage: https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/4abcdc70-a6b4-11ef-a768-ef281bee2aed
 
 ## Job monitoring
 
@@ -138,7 +138,7 @@ DAQ machines storage usage: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashb
 
 JustIn https://justin.dune.hep.ac.uk/docs/
 
-JustIn monitoring from JustIn db: https://dune.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/4717b1e0-175c-11ef-b9ca-6fc4e3f16d60
+JustIn monitoring from JustIn db: **will be updated from Edinburgh Opensearch soon**
 
 POMS https://pomsgpvm01.fnal.gov/poms/show_campaigns
 
