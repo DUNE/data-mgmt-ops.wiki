@@ -126,7 +126,7 @@ Dcache network  https://mrtg.fnal.gov/weathermap/wx-protodune.html (requires pro
 
 ESNET plot https://my.es.net/oscars/view/RR94 (changed from the previous /P6FG)
 
-DUNE FTS monitoring: **will be updated from Edinburgh Opensearch soon**
+DUNE FTS monitoring: https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/62f5d1e0-b25b-11ef-a768-ef281bee2aed
 
 protoDUNE data pipeline monitoring: https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/721a7fd0-a77b-11ef-a768-ef281bee2aed
 
