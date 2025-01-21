@@ -6,13 +6,15 @@ This will be for quick status in the DUNE Data Management meeting
 Iceberg--have metadata on files , need to get ingestd working to read iceberg01
 
 # Pending Merges
-hd-protodune-det-reco (Jake)
-fardet-LE (Aaron)
+hd-protodune-det-reco (Jake). Almost done just a few more files
+fardet-LE (Aaron). Samples 1 and 2 merged, sample 3 doesn't need to be merged
 
 # Completed productions
 fardet hd/vd 2023:
 
-still have reco2_ana.root files on disk, will we merge?
+still have reco2_ana.root files on disk, will we merge?  Per Dom Brailsford we should save these files, waiting on him 
+to determine if we should try to merge or tar.
+
 
 # Mostly-completed productions
 hd-protodune-det-reco keepup
@@ -26,4 +28,4 @@ fardet LE production
 
 Pantelis Melis
 
-TMS stuff at NERSC
+TMS stuff at NERSC--Steve in contact with Michael Dolce have given him instructions on how to make metadata.  Tammy says there may be another set of files out there other than these.
