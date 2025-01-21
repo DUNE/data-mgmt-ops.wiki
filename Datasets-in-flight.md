@@ -5,6 +5,8 @@ This will be for quick status in the DUNE Data Management meeting
 # Raw data
 Iceberg--have metadata on files , need to get ingestd working to read iceberg01
 
+Trigger primitives from hd-protodune are all on tape but do they still need to be on disk?  pending query to CRAB
+
 # Pending Merges
 hd-protodune-det-reco (Jake). Almost done just a few more files
 fardet-LE (Aaron). Samples 1 and 2 merged, sample 3 doesn't need to be merged
