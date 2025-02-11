@@ -5,6 +5,8 @@ This will be for quick status in the DUNE Data Management meeting
 # Raw data
 Iceberg--have metadata on files , need to get ingestd working to read iceberg01
 
+2x2 will they run cosmics
+
 Trigger primitives from hd-protodune are all on tape but do they still need to be on disk?  pending query to CRAB (need to follow up)
 
 # Pending Merges
