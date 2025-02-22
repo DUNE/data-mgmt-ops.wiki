@@ -7,26 +7,30 @@ Iceberg--have metadata on files , need to get ingestd working to read iceberg01
 
 2x2 will they run cosmics
 
-Trigger primitives from hd-protodune are all on tape but do they still need to be on disk?  pending query to CRAB (need to follow up)
+Trigger primitives from hd-protodune are all on tape but do they still need to be on disk?  
+protodune conveners say yes, they will eventually analyze them.  open to a plan where all are not on disk at once.
 
 # Pending Merges
 hd-protodune-det-reco (Jake). Done
-fardet-LE (Aaron). Samples 1 and 2 merged, sample 6, 7 will eventually need to be merged 
+fardet-LE (Aaron). Samples 1 and 2 merged, sample 6, 7 will eventually need to be merged
+samples 3-5,8-10 done but need rules to get them on to tape.
+ 
 
 # Completed productions
 fardet hd/vd 2023:
 
-still have reco2_ana.root files on disk, will we merge?  Per Dom Brailsford we should save these files, waiting on him 
-to determine if we should try to merge or tar.
+Have to hadd these files to make them big enough.. Heidi's script should work.
 
 
 # Mostly-completed productions
 
 PDSPProd4a 0.5 GeV (Jake)
-need to merge some very small root files, under discussion
+Completed and merged but not on tape yet.
+
 
 # Productions in flight
 fardet LE production
+See above.
 
 # User datasets
 
