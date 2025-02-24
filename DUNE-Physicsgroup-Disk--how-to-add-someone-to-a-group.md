@@ -27,3 +27,9 @@ chown pweather:dunebeam pweather
 
 Then all further files under pweather:dunebeam will also be owned by pweather:dunebeam
 
+
+Note that during business hours the password and group files of the dunegpvms are updated once an hour at the :30 point 
+so the new group won't show up in the group list of the user won't show up until that point.  VOMS is updated
+twice an hour at :00 and :30.
+
+
