@@ -9,11 +9,12 @@ Iceberg--have metadata on files , need to get ingestd working to read iceberg01
 
 Trigger primitives from hd-protodune are all on tape but do they still need to be on disk?  
 protodune conveners say yes, they will eventually analyze them.  open to a plan where all are not on disk at once.
+Raise at CRAB.
 
 # Pending Merges
 hd-protodune-det-reco (Jake). Done
-fardet-LE (Aaron). Samples 1 and 2 merged, sample 6, 7 will eventually need to be merged
-samples 3-5,8-10 done but need rules to get them on to tape.
+fardet-LE (Aaron). Samples 1 and 2 merged, sample 6, 7 merged.. (need on-disk rules for all those)
+samples 3-5,8-11 done, rules made to get them onto tape are in progress.  Still to come 12,13,14.
  
 
 # Completed productions
@@ -26,6 +27,7 @@ Have to hadd these files to make them big enough.. Heidi's script should work.
 
 PDSPProd4a 0.5 GeV (Jake)
 Completed and merged but not on tape yet.
+Some files were done wrong, redone, had to be deleted off disk and tape and replaced.
 
 
 # Productions in flight
