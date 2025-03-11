@@ -17,7 +17,7 @@
  | PRAGUE | 401 | | | | | |
  | QMUL   | | | | | | |
  | RAL_ANTARES | | | | | | |
- | RAL_ECHO | | | | | | | 
+ | RAL_ECHO | 403*| | | | | | 
  | RAL-PP | Works! | | | | | | 
  | SURFSARA | | | | | | | 
  | T3_US_NERSC | | | | | | |
