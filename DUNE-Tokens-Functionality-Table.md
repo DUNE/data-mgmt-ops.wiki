@@ -6,18 +6,18 @@
  | DUNE_ES_PIC   | | | | | | |
  | DUNE_FR_CCIN2P3_DISK | | | | | | |
  | DUNE_FR_CCIN2P3_TAPE | | | | | | |
- | DUNE_IT_INFN_CNAF. | | | | | | |
+ | DUNE_IT_INFN_CNAF | | | | | | |
  | DUNE_UK_GLASGOW | | | | | | |
  | DUNE_UK_LANCASTER_CEPH | | | | | | |
  | DUNE_UK_MANCHESTER_CEPH | | | | | | |
- | DUNE_US_BNL_SDCC | | | | | | |
- | DUNE_US_FNAL_DISK_STAGE. |||||||
-| FNAL_DCACHE    |              |                |         |   |  |   |
+ | DUNE_US_BNL_SDCC | 401 | | | | | |
+ | DUNE_US_FNAL_DISK_STAGE | Works! ||||||
+| FNAL_DCACHE    |  Works!     |                |         |   |  |   |
  | NIKHEF | | | | | | |
- | PRAGUE | | | | | | |
+ | PRAGUE | 401 | | | | | |
  | QMUL   | | | | | | |
  | RAL_ANTARES | | | | | | |
  | RAL_ECHO | | | | | | | 
- | RAL-PP | | | | | | | 
+ | RAL-PP | Works! | | | | | | 
  | SURFSARA | | | | | | | 
  | T3_US_NERSC | | | | | | |
