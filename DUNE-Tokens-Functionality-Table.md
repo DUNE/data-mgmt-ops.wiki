@@ -4,7 +4,7 @@
 | DUNE_CA_SFU | | | | | | |
 | DUNE_CERN_EOS  |  Works!   😀 |               |         |   |  |   |
  | DUNE_ES_PIC   | | | | | | |
- | DUNE_FR_CCIN2P3_DISK | | | | | | |
+ | DUNE_FR_CCIN2P3_DISK | 401 | | | | | |
  | DUNE_FR_CCIN2P3_TAPE | | | | | | |
  | DUNE_IT_INFN_CNAF | | | | | | |
  | DUNE_UK_GLASGOW | | | | | | |
