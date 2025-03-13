@@ -8,7 +8,7 @@
  | DUNE_FR_CCIN2P3_TAPE | | | | | | |
  | DUNE_IT_INFN_CNAF | | | | | | |
  | DUNE_UK_GLASGOW | | | | | | |
- | DUNE_UK_LANCASTER_CEPH | 403 | | | | | |
+ | DUNE_UK_LANCASTER_CEPH | Works! | | | | | |
  | DUNE_UK_MANCHESTER_CEPH | | | | | | |
  | DUNE_US_BNL_SDCC | 401 | | | | | |
  | DUNE_US_FNAL_DISK_STAGE | Works! ||||||
