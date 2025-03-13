@@ -15,7 +15,7 @@
 | FNAL_DCACHE    |  Works!     |                |         |   |  |   |
  | NIKHEF | | | | | | |
  | PRAGUE | 401 | | | | | |
- | QMUL   | | | | | | |
+ | QMUL   | received ticket| | | | | |
  | RAL_ANTARES | | | | | | |
  | RAL_ECHO | 403*| | | | | | 
  | RAL-PP | Works! | | | | | | 
