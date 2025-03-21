@@ -20,20 +20,17 @@ NP04 cold box stuff coming soon.
 
 # Pending Merges
 fardet hd and vd from mc2023a runs. need to merge the reco2ana files.  Heidi's script should work, we can hadd them.
+Gave a sample set of these to Ethan.  Appears that some of the rules went away but we should be able to recover.
  
 
 # Completed productions
-fardet hd/vd 2023:
-
-Have to hadd these files to make them big enough.. Heidi's script should work.
 
 
 # Mostly-completed productions
 
-PDSPProd4a 0.5 GeV (Jake)
-Completed and merged but not on tape yet.
-Some files were done wrong, redone, had to be deleted off disk and tape and replaced.
-Metacat dataset exists, corresponding rucio one doesn't yet.. E-mail sent to Jake / Aaron
+hd-protodune-det-reco
+datasets have been made for the calibana tuples, and sent to tape, but not yet for the keepup root files.
+Some cleanup necessary for double rules and a few files not retired out of metacat.
 
 # Productions in flight
 fardet LE production--still need dataset URL for sample #14
@@ -45,3 +42,5 @@ fardet LE production--still need dataset URL for sample #14
 Pantelis Melis
 
 TMS stuff at NERSC--Steve in contact with Michael Dolce have given him instructions on how to make metadata.  Tammy says there may be another set of files out there other than these.
+
+The weather* sam files that Matteo requested to copy to INFN.
