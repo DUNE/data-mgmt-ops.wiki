@@ -23,7 +23,6 @@ https://fermi.servicenowservices.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalo
 Also request a UID to match.. i.e. for dunebeam you should request both dunebeam user and dunebeam group.
 Once the service desk gets back to you with the UID and GID then it is OK to start the FERRY process
 
-_`ferry-cli -e createGroup --groupname=dunebeam --grouptype=UnixGroup --gid=8126`_
 
 # Create the group in ferry
 
