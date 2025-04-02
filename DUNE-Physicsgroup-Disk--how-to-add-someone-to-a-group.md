@@ -6,14 +6,20 @@ and give them the extra FQAN.  Then once Ferry has done its thing, make a direct
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "username=pweather" --data-urlencode "groupname=dunebeam" --data-urlencode "grouptype=UnixGroup"  https://ferry.fnal.gov:8445/addUserToGroup
 
+_`ferry-cli -e addUserToGroup --username=pweather --groupname=dunebeam --grouptype=UnixGroup `_
+
 # Setting the user access to the compute resource with that group
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "username=pweather" --data-urlencode "resourcename=dune" --data-urlencode "groupname=dunebeam"  https://ferry.fnal.gov:8445/setUserAccessToComputeResource
+
+_`ferry-cli -e setUserAccessToComputeResource --username=pweather --resourcename=dune --groupname=dune beam`_
 
 
 # Adding that FQAN to the user
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "username=pweather" --data-urlencode "fqan=/dune/Role=Beam/Capability=NULL" --data-urlencode "unitname=dune" https://ferry.fnal.gov:8445/setUserExperimentFQAN
+
+_`ferry-cli -e setUserExperimentFQAN --username=pweather --fqan=/dune/Role=Beam/Capability=NULL --unitname=dune`_
 
 # making the directory
 
