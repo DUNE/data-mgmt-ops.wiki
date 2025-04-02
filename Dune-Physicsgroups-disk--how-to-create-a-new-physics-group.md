@@ -23,29 +23,44 @@ https://fermi.servicenowservices.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalo
 Also request a UID to match.. i.e. for dunebeam you should request both dunebeam user and dunebeam group.
 Once the service desk gets back to you with the UID and GID then it is OK to start the FERRY process
 
+_`ferry-cli -e createGroup --groupname=dunebeam --grouptype=UnixGroup --gid=8126`_
+
 # Create the group in ferry
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "groupname=dunebeam" --data-urlencode "grouptype=UnixGroup" --data-urlencode "gid=8126" https://ferry.fnal.gov:8445/createGroup
+
+_`ferry-cli -e createGroup --groupname=dunebeam --grouptype=UnixGroup --gid=8126`_
+
+Note if you do the above more than a day after the group is created it will fail because the group will be auto-imported into FERRY already.
 
 # Add the group to the DUNE unit
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "groupname=dunebeam" --data-urlencode "grouptype=UnixGroup" --data-urlencode "unitname=dune" https://ferry.fnal.gov:8445/addGroupToUnit
 
+_`ferry-cli -e addGroupToUnit --groupname=dunebeam --grouptype=UnixGroup --unitname=dune`_
+
 # Add the user to the group
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "username=dunebeam" --data-urlencode  "groupname=dunebeam" --data-urlencode "grouptype=UnixGroup" https://ferry.fnal.gov:8445/addUserToGroup
+
+_`ferry-cli -e addUserToGroup --username=dunebeam --groupname=dunebeam --grouptype=UnixGroup `_
 
 # Create a new FQAN
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "fqan=/dune/Role=Beam/Capability=NULL" --data-urlencode "unitname=dune" --data-urlencode "groupname=dunebeam" https://ferry.fnal.gov:8445/createFQAN
 
+_`ferry-cli -e createFQAN --fqan="/dune/Role=Beam/Capability=NULL" --unitname=dune --groupname=dunebeam `_
+
 # Create a Capability Set
 
  curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "setname=dunebeam" --data-urlencode "pattern=compute.cancel,compute.create,compute.modify,compute.read,storage.create:/dune/persistent/physicsgroups/dunebeam,storage.create:/dune/scratch/users/${uid},storage.read:/dune"  https://ferry.fnal.gov:8445/createCapabilitySet
+
+_`ferry-cli -e createCapabilitySet --setname=dunebeam --pattern="compute.cancel,compute.create,compute.modify,compute.read,storage.create:/dune/persistent/physicsgroups/dunebeam,storage.create:/dune/scratch/users/${uid},storage.read:/dune" `_
 
 # Associate the Capability Set with the FQAN
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "setname=dunebeam" --data-urlencode "unitname=dune" --data-urlencode "role=beam" https://ferry.fnal.gov:8445/addCapabilitySetToFQAN
 
+_`ferry-cli -e addCapabilitySetToFQAN --setname=dunebeam --unitname=dune --role=beam `_
 
 
