@@ -12,7 +12,7 @@ _`ferry-cli -e addUserToGroup --username=pweather --groupname=dunebeam --groupty
 
 curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "username=pweather" --data-urlencode "resourcename=dune" --data-urlencode "groupname=dunebeam"  https://ferry.fnal.gov:8445/setUserAccessToComputeResource
 
-_`ferry-cli -e setUserAccessToComputeResource --username=pweather --resourcename=dune --groupname=dune beam`_
+_`ferry-cli -e setUserAccessToComputeResource --username=pweather --resourcename=dune --groupname=dunebeam`_
 
 
 # Adding that FQAN to the user
