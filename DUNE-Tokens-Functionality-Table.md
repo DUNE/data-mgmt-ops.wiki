@@ -9,7 +9,7 @@
  | DUNE_IT_INFN_CNAF |works 😄 | | | | | |
  | DUNE_UK_GLASGOW | | | | | | |
  | DUNE_UK_LANCASTER_CEPH | | | | | | |
- | DUNE_UK_MANCHESTER_CEPH | | | | | | |
+ | DUNE_UK_MANCHESTER_CEPH |works 😄 | | | | | |
  | DUNE_US_BNL_SDCC | | | | | | |
  | DUNE_US_FNAL_DISK_STAGE | ||||||
 | FNAL_DCACHE    | |                |         |   |  |   |
