@@ -8,10 +8,10 @@
  | DUNE_FR_CCIN2P3_TAPE | | | | | | |
  | DUNE_IT_INFN_CNAF | | | | | | |
  | DUNE_UK_GLASGOW | | | | | | |
- | DUNE_UK_LANCASTER_CEPH |! | | | | | |
+ | DUNE_UK_LANCASTER_CEPH | | | | | | |
  | DUNE_UK_MANCHESTER_CEPH | | | | | | |
- | DUNE_US_BNL_SDCC | 401 | | | | | |
- | DUNE_US_FNAL_DISK_STAGE |! ||||||
+ | DUNE_US_BNL_SDCC | | | | | | |
+ | DUNE_US_FNAL_DISK_STAGE | ||||||
 | FNAL_DCACHE    | |                |         |   |  |   |
  | NIKHEF | | | | | | |
  | PRAGUE | | | | | | |
