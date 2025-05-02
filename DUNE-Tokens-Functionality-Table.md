@@ -6,7 +6,7 @@
  | DUNE_ES_PIC   | | | | | | |
  | DUNE_FR_CCIN2P3_DISK | | | | | | |
  | DUNE_FR_CCIN2P3_TAPE | | | | | | |
- | DUNE_IT_INFN_CNAF | | | | | | |
+ | DUNE_IT_INFN_CNAF |works 😄 | | | | | |
  | DUNE_UK_GLASGOW | | | | | | |
  | DUNE_UK_LANCASTER_CEPH | | | | | | |
  | DUNE_UK_MANCHESTER_CEPH | | | | | | |
@@ -17,7 +17,7 @@
  | PRAGUE | | | | | | |
  | QMUL   | | | | | | |
  | RAL_ANTARES | | | | | | |
- | RAL_ECHO |xrootd works| | | | | | 
+ | RAL_ECHO |works on testing server| | | | | | 
  | RAL-PP | | | | | | | 
  | SURFSARA | | | | | | | 
  | T3_US_NERSC | | | | | | |
