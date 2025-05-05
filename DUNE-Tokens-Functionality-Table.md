@@ -2,7 +2,7 @@
 | ---         | ---       | ---       | ---   | --- | --- | --- | 
 | CERN_PDUNE_CASTOR | | | | | | |
 | DUNE_CA_SFU | | | | | | |
-| DUNE_CERN_EOS  | |               |         |   |  |   |
+| DUNE_CERN_EOS  |works as expected, no xrootd write at the moment |               |         |   |  |   |
  | DUNE_ES_PIC   | | | | | | |
  | DUNE_FR_CCIN2P3_DISK | | | | | | |
  | DUNE_FR_CCIN2P3_TAPE | | | | | | |
