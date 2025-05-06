@@ -1,6 +1,6 @@
 | RSE         | gfal-ls  | gfal-copy  | gfal-rm  | xrdcp | FTS3 | rucio delete |
 | ---         | ---       | ---       | ---   | --- | --- | --- | 
-| CERN_PDUNE_CASTOR | | | | | | |
+| CERN_PDUNE_CASTOR |not possible to be ready in the short term | | | | | |
 | DUNE_CA_SFU | | | | | | |
 | DUNE_CERN_EOS  |works as expected, no xrootd write at the moment |               |         |   |  |   |
  | DUNE_ES_PIC   | | | | | | |
