@@ -17,7 +17,7 @@
  | PRAGUE | | | | | | |
  | QMUL   | | | | | | |
  | RAL_ANTARES | | | | | | |
- | RAL_ECHO |works on testing server| | | | | | 
+ | RAL_ECHO |works 😄| | | | | | 
  | RAL-PP | | | | | | | 
  | SURFSARA | | | | | | | 
  | T3_US_NERSC | | | | | | |
