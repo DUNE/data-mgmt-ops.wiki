@@ -7,7 +7,7 @@
  | DUNE_FR_CCIN2P3_DISK |works 😄 | | | | | |
  | DUNE_FR_CCIN2P3_TAPE | | | | | | |
  | DUNE_IT_INFN_CNAF |works 😄 | | | | | |
- | DUNE_UK_GLASGOW | | | | | | |
+ | DUNE_UK_GLASGOW |works 😄 | | | | | |
  | DUNE_UK_LANCASTER_CEPH |works 😄 | | | | | |
  | DUNE_UK_MANCHESTER_CEPH |works 😄 | | | | | |
  | DUNE_US_BNL_SDCC | | | | | | |
