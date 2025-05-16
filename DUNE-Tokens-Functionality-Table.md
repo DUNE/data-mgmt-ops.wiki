@@ -18,6 +18,6 @@
  | QMUL   | | | | | | |
  | RAL_ANTARES | | | | | | |
  | RAL_ECHO |works 😄| | | | | | 
- | RAL-PP | | | | | | | 
+ | RAL-PP |needs change configs from /dune to / | | | | | | 
  | SURFSARA | | | | | | | 
  | T3_US_NERSC | | | | | | |
