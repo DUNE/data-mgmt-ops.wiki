@@ -14,7 +14,7 @@
  | DUNE_US_FNAL_DISK_STAGE |works 😄  ||||||
 | FNAL_DCACHE    |. works 😄 |                |         |   |  |   |
  | NIKHEF | | | | | | |
- | PRAGUE | | | | | | |
+ | PRAGUE |works | | | | | |
  | QMUL   | | | | | | |
  | RAL_ANTARES | | | | | | |
  | RAL_ECHO |works 😄| | | | | | 
