@@ -8,7 +8,7 @@
  | DUNE_UK_GLASGOW |works 😄 | | | | | |
  | DUNE_UK_LANCASTER_CEPH |works 😄 | | | | | |
  | DUNE_UK_MANCHESTER_CEPH |works 😄 | | | | | |
- | DUNE_US_BNL_SDCC |https works, investigating xrootd | | | | | |
+ | DUNE_US_BNL_SDCC |works 😄 | | | | | |
  | DUNE_US_FNAL_DISK_STAGE |works 😄  ||||||
 | FNAL_DCACHE    |. works 😄 |                |         |   |  |   |
  | NIKHEF | | | | | | |
