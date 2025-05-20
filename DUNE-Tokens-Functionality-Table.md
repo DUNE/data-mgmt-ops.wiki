@@ -1,6 +1,6 @@
 | RSE         | gfal-ls  | gfal-copy  | gfal-rm  | xrdcp | FTS3 | rucio delete |
 | ---         | ---       | ---       | ---   | --- | --- | --- | 
-| DUNE_CA_SFU | | | | | | |
+| DUNE_CA_SFU |xootd works, investigating https| | | | | |
 | DUNE_CERN_EOS  |works as expected 😄, no xrootd write at the moment |               |         |   |  |   |
  | DUNE_ES_PIC   | | | | | | |
  | DUNE_FR_CCIN2P3_DISK |works 😄 | | | | | |
