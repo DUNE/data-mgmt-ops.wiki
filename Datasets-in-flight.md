@@ -5,11 +5,9 @@ This will be for quick status in the DUNE Data Management meeting
 # Raw data
 Iceberg--have metadata on files , need to get ingestd working to read iceberg01
 
-2x2 are likely to run some light injection runs but we don't know when exactly.
+2x2 are likely to run some light injection runs in July
 
-Trigger primitives from hd-protodune are all on tape but do they still need to be on disk?  
-protodune conveners say yes, they will eventually analyze them.  open to a plan where all are not on disk at once.
-Raise at CRAB.
+Ping at CRAB again this month on hd-protodune trigger primitives.
 
 hd-protodune TPC data sets in progress. Ana Paula has a set of draft metacat queries.. have to talk to Aaron.
 
@@ -17,6 +15,8 @@ NP02 top drift electronics now running still on legacy DAQ system, move to main 
 raw data doesn't need to go to tape until then.
 
 NP04 cold box stuff coming soon.
+
+vd-protodune need to agree on the retention class of the test data they are taking now.
 
 # Pending Merges
 fardet hd and vd from mc2023a runs. need to merge the reco2ana files.  Heidi's script should work, we can hadd them.
@@ -33,9 +33,8 @@ datasets have been made for the calibana tuples, and sent to tape, but not yet f
 Some cleanup necessary for double rules and a few files not retired out of metacat.
 
 # Productions in flight
-fardet LE production--still need dataset URL for sample #14
-6 files from sample 8 have damaged checksum at Manchester
-
+fardet LE reco 2.
+Have to review the reco1 datasets from the fardet-LE, they have some missing files that are not in rucio.
 
 # User datasets
 
