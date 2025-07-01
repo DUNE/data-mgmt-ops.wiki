@@ -9,7 +9,9 @@ Iceberg--have metadata on files , need to get ingestd working to read iceberg01
 
 Ping at CRAB again this month on hd-protodune trigger primitives.
 
-hd-protodune TPC data sets in progress. Ana Paula has a set of draft metacat queries.. have to talk to Aaron.
+hd-protodune TPC data sets:  Aaron has made the metacat sets.. rucio sets still not there,
+have to figure out how to structure the rules on them.. also the question of why the conditions DB was not included
+in the metacat queries that made those.
 
 NP02 top drift electronics now running still on legacy DAQ system, move to main system next month or so.
 raw data doesn't need to go to tape until then.
@@ -36,6 +38,9 @@ Some cleanup necessary for double rules and a few files not retired out of metac
 fardet LE reco 2.
 Have to review the reco1 datasets from the fardet-LE, they have some missing files that are not in rucio.
 
+BSM--Aaron made the first 60 TB dataset.
+
+
 # User datasets
 
 Pantelis Melis
@@ -43,3 +48,5 @@ Pantelis Melis
 TMS stuff at NERSC--Steve in contact with Michael Dolce have given him instructions on how to make metadata.  Tammy says there may be another set of files out there other than these.
 
 The weather* sam files that Matteo requested to copy to INFN.
+
+files that Asa Nehm needs to bring back from NERSC
