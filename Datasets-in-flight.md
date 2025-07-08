@@ -39,6 +39,8 @@ fardet LE reco 2.
 Have to review the reco1 datasets from the fardet-LE, they have some missing files that are not in rucio.
 
 BSM--Aaron made the first 60 TB dataset.
+This is on tape, done.
+
 
 
 # User datasets
