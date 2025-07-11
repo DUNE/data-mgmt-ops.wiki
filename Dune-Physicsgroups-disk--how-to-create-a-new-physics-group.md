@@ -4,12 +4,17 @@ The use of the physicsgroups area is described here, as are all the existing gro
 
 https://wiki.dunescience.org/wiki/DUNE_Computing/Using_the_Physics_Groups_Persistent_Space_at_Fermilab
 
-Steve todo--need to make scripts of this sequence with substitutions for the various fields
-There is a Service Desk ticket RITM1340711 that is requesting the Service Desk to automate all of this.
+It is now possible for users to request that they be added to these roles via the 
+"Update My Affiliation Role" form.
+https://fermi.servicenowservices.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D423d4bb41b4e2550746aa82fe54bcb8b%26sysparm_link_parent%3Da5a8218af15014008638c2db58a72314%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default%26sysparm_view%3Dcatalog_default
+
+
 
 
 DUNE has 11 physicsgroups represented in the /pnfs/dune/persistent/physicsgroups area.  
-This document shows what it takes to make one of those groups initially.
+This document shows what it takes to make one of those groups initially.  Note that the curl commands in this document are
+using x.509 access to Ferry which no longer works, I recommend the ferry-cli utility written by Shreyas.
+
 
 There are six key points:  1) Making a new group id, 2) associating that group id with the DUNE
 unit 3) creating a new FQAN. 4) associating that FQAN with the DUNE unit 5) making a new capability set
