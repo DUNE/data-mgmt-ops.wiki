@@ -16,7 +16,7 @@
  | QMUL   |works 😄 | | | | | |
  | RAL_ECHO |works 😄| | | | | | 
  | RAL-PP |needs change configs from /dune to / | | | | | | 
- | SURFSARA | | | | | | | 
+ | SURFSARA |works 😄 | | | | | | 
  | T3_US_NERSC | | | | | | |
  | | | | | | | |
  | CERN_PDUNE_CASTOR |not possible to be ready in the short term | | | | | |
