@@ -5,7 +5,7 @@ The Rucio Documentation: <http://rucio.cern.ch/documentation/>
 Introduction--during the ProtoDUNE II run we attempted to hold all current raw data on disk at CERN in the Rucio Storage Element DUNE_CERN_EOS.  However, the bulk of data that was taken forced us to spread it out over a large number of sites. This is similar to what was done in ProtoDUNE I except that the directory structure has changed to have 
 some hex hashes in the directory paths.  Rucio is the way going forward and we want to get people used to using it.
 
-All current members of the DUNE VOMS now have read access to rucio.  
+All current members of the DUNE now have read access to rucio.  
 
 ## For running inside SL7 apptainer container:
 
@@ -30,36 +30,11 @@ system python on rhel7 machines is too old to work with rucio)
 
 ```
 setup rucio
-setup kx509
 ```
 
-##   Next get your x509 grid proxy.
 
-One can get their grid proxy by doing `kx509` with a valid kerberos ticket.
 
-```
-kdestroy
-kinit <username>@FNAL.GOV
-kx509
-```
 
-If you want to read files anywhere other than CERN you will also have to do a voms-proxy-init
-
-voms-proxy-init -voms dune:/dune/Role=Analysis -noregen
-
-### alternate solution on lxplus with apptainer:
-
-If running the fermilab apptainer on lxplus (alma9)
-
-**Before** you launch the apptainer
-
-```
-kdestroy
-kinit <username>@FNAL.GOV
-kx509
-```
-
-then launch the apptainer and things should work. 
 
 ##   Define your Rucio account name – it should be your FNAL account
 
@@ -86,7 +61,6 @@ There is a full working rucio, metacat, and data dispatcher client in Spack.
 . /cvmfs/larsoft.opensciencegrid.org/spack-packages/setup-env.sh
 spack load r-m-dd-config experiment=dune
 
-spack load kx509
 ```
 
 The r-m-dd config package sets up rucio and metacat and sets all the environment variables necessary.
