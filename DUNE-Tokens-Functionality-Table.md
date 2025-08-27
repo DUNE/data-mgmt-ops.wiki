@@ -10,12 +10,12 @@
  | DUNE_UK_MANCHESTER_CEPH |works 😄 | | | | | |
  | DUNE_US_BNL_SDCC |works 😄 | | | | | |
  | DUNE_US_FNAL_DISK_STAGE |works 😄  ||||||
-| FNAL_DCACHE    |. works 😄 |                |         |   |  |   |
- | NIKHEF | | | | | | |
+| FNAL_DCACHE    |works 😄 |                |         |   |  |   |
+ | NIKHEF |works 😄 | | | | | |
  | PRAGUE |works 😄| | | | | |
  | QMUL   |works 😄 | | | | | |
  | RAL_ECHO |works 😄| | | | | | 
- | RAL-PP |needs change configs from /dune to / | | | | | | 
+ | RAL-PP |works 😄 | | | | | | 
  | SURFSARA |works 😄 | | | | | | 
  | T3_US_NERSC | | | | | | |
  | | | | | | | |
