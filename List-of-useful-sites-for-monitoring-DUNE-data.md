@@ -65,7 +65,9 @@ MetaCat history:
 
 https://lsvip.fnal.gov/monitor/d/000000002/rucio-operational-overview?orgId=1&from=1709889091063&to=1710254544922
 
-Rucio pods: https://lsvip.fnal.gov/monitor/d/Y-N7rQPHz/dune-rucio-pods-monitoring?orgId=1&from=now-24h&to=now
+~~Rucio pods: https://lsvip.fnal.gov/monitor/d/Y-N7rQPHz/dune-rucio-pods-monitoring?orgId=1&from=now-24h&to=now~~
+
+Updated Rucio pods:  https://lsvip.fnal.gov/monitor/d/0aeC_prHz/dune-rucio-pods-monitoring?orgId=1&from=now-24h&to=now
 
 ## Relevant databases
 
