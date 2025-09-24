@@ -5,12 +5,10 @@ This will be for quick status in the DUNE Data Management meeting
 # Raw data
 Iceberg--have metadata on files , need to get ingestd working to read iceberg01.  Michelle Stancari our iceberg contact now
 
-2x2 are likely to run some light injection runs in September--Doug working on bringing ingestd back alive.  fts3-public.fnal.gov which we use for this ingestd not currently functional.
+2x2 are likely to run some light injection runs in September--Doug working on bringing ingestd back alive. 
 
 
 NP04 cold box stuff coming soon.
-
-vd-protodune --all the raw data is on tape but need to organize into data sets. 
 
 vd-protodune keep up processing
 Also need to organize output of vd-protodune-det-reco the same.
