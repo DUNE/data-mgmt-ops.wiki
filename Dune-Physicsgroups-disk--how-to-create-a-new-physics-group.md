@@ -57,9 +57,9 @@ _`ferry-cli -e createFQAN --fqan="/dune/Role=Beam/Capability=NULL" --unitname=du
 
 # Create a Capability Set
 
- curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "setname=dunebeam" --data-urlencode "pattern=compute.cancel,compute.create,compute.modify,compute.read,storage.create:/dune/persistent/physicsgroups/dunebeam,storage.create:/dune/scratch/users/${uid},storage.read:/dune"  https://ferry.fnal.gov:8445/createCapabilitySet
+ curl -sk --cert /tmp/x509up_u2904 --key /tmp/x509up_u2904 --capath /etc/grid-security/certificates --get --data-urlencode "setname=dunebeam" --data-urlencode "pattern=compute.cancel,compute.create,compute.modify,compute.read,storage.create:/persistent/physicsgroups/dunebeam,storage.create:/scratch/users/${uid},storage.read:/,storage.create:/persistent/jobsub/jobs,storage.create:/resilient/jobsub_stage"  https://ferry.fnal.gov:8445/createCapabilitySet
 
-_`ferry-cli -e createCapabilitySet --setname=dunebeam --pattern="compute.cancel,compute.create,compute.modify,compute.read,storage.create:/dune/persistent/physicsgroups/dunebeam,storage.create:/dune/scratch/users/${uid},storage.read:/dune" `_
+_`ferry-cli -e createCapabilitySet --setname=dunebeam --pattern="compute.cancel,compute.create,compute.modify,compute.read,storage.create:/persistent/physicsgroups/dunebeam,storage.create:/scratch/users/\${uid},storage.read:/,storage.create:/persistent/jobsub/jobs,storage.create:/resilient/jobsub_stage" `_
 
 # Associate the Capability Set with the FQAN
 
