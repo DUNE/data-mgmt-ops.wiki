@@ -149,6 +149,7 @@ JustIn monitoring from JustIn db: **will be updated from Edinburgh Opensearch so
 
 POMS https://pomsgpvm01.fnal.gov/poms/show_campaigns
 
+Why was my job held?  https://fifemon.fnal.gov/monitor/d/000000146/why-are-my-jobs-held?from=now-24h&to=now&var-cluster=fifebatch&orgId=1
 
 Fifebatch - can check out batch sites https://fifemon.fnal.gov/kibana/goto/ee9456df25ce77417eaee9ffa56c4def
 
