@@ -1,6 +1,6 @@
-## General DUNE connection issues
+## General DUNE computing FAQ
 
-https://github.com/DUNE/FAQ/projects/1
+https://github.com/orgs/DUNE/projects/19
 
 ## issue trackers
 
