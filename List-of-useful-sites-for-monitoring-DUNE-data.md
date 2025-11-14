@@ -143,7 +143,7 @@ DAQ machines storage usage: https://dune-os.monitoring.edi.scotgrid.ac.uk/app/da
 
 (Heidi’s old link https://wiki.dunescience.org/wiki/Useful_Production_Links)
 
-JustIn https://justin.dune.hep.ac.uk/docs/
+JustIn https://dunejustin.fnal.gov/docs/
 
 JustIn monitoring from JustIn db: **will be updated from Edinburgh Opensearch soon**
 
