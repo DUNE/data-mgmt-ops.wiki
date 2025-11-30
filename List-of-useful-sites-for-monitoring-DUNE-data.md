@@ -41,6 +41,10 @@ IngestD: https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/6f90
 
 DeclaD: https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/8cf42b30-96af-11ef-9cae-a367e6bca690
 
+## OS overview
+
+[Edinburg dashboard]( https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards?security_tenant=dune_tenant#/view/4a368ed0-9152-11ef-9cae-a367e6bca690?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-24h,to:now))&_a=(description:'',filters:!(),fullScreenMode:!f,options:(hidePanelTitles:!f,useMargins:!t),query:(language:kuery,query:''),timeRestore:!t,title:'DUNE%20services',viewMode:view) )
+
 ## Metacat 
 
 MetaCat demo:
