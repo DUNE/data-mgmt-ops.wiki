@@ -71,7 +71,9 @@ https://lsvip.fnal.gov/monitor/d/000000002/rucio-operational-overview?orgId=1&fr
 
 ~~Rucio pods: https://lsvip.fnal.gov/monitor/d/Y-N7rQPHz/dune-rucio-pods-monitoring?orgId=1&from=now-24h&to=now~~
 
-Updated Rucio pods:  https://lsvip.fnal.gov/monitor/d/0aeC_prHz/dune-rucio-pods-monitoring?orgId=1&from=now-24h&to=now
+~~Updated Rucio pods:  https://lsvip.fnal.gov/monitor/d/0aeC_prHz/dune-rucio-pods-monitoring?orgId=1&from=now-24h&to=now~~
+
+Landscape Rucio pods: https://landscape.fnal.gov/monitor/d/0aeC_prHz/dune-rucio-pods-monitoring?orgId=1&from=now-6h&to=now
 
 ## Relevant databases
 
